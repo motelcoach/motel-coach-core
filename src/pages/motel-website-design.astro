@@ -31,40 +31,10 @@ const jsonLd = {
       "serviceType": "Web Design & Development",
       "offers": {
         "@type": "Offer",
-        "price": "40",
+        "name": "Direct Booking Website",
+        "price": "2950",
         "priceCurrency": "AUD",
-        "priceSpecification": {
-          "@type": "RecurringCharge",
-          "billingIncrement": "P1M",
-          "description": "Monthly hosting and security management"
-        }
-      },
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Motel Website Packages",
-        "itemListElement": [
-          {
-            "@type": "Offer",
-            "name": "The Website Refresh",
-            "price": "150",
-            "priceCurrency": "AUD",
-            "description": "High-speed tune-up for your existing motel website. Speed injection, conversion alignment and technical debt cleanup."
-          },
-          {
-            "@type": "Offer",
-            "name": "The DIY Motel Site Builder",
-            "price": "495",
-            "priceCurrency": "AUD",
-            "description": "Self-build motel website on the high-performance framework with Website SEO Course, designed for the tech-savvy on-site manager. Plus $40/month care plan."
-          },
-          {
-            "@type": "Offer",
-            "name": "The High-Performance New Build",
-            "price": "3550",
-            "priceCurrency": "AUD",
-            "description": "Ground-up motel website built on our battle-tested motel framework. Standardized high-conversion architecture for the 2026 hospitality landscape."
-          }
-        ]
+        "description": "Ground-up motel website built on our high-conversion framework. Price is $2,950 + GST. Hosting, backups, security, and content updates are an on-going cost of $29 per month."
       }
     },
     {
@@ -99,7 +69,7 @@ const jsonLd = {
           "name": "How much does a motel website cost to maintain, and how long does the build take?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Hosting and technical security are managed for $40 per month. A standard high-conversion build has an estimated duration of 4 weeks, ensuring you move from a leak to a lead in just one month."
+            "text": "The on-going cost is $29 per month, covering hosting, backups, security, and content updates. A standard high-conversion build has an estimated duration of 4 weeks."
           }
         }
       ]
@@ -107,11 +77,51 @@ const jsonLd = {
   ]
 };
 
+const recentBuilds = [
+  {
+    name: "Motel Caloundra",
+    domain: "motelcaloundra.com.au",
+    href: "https://motelcaloundra.com.au/",
+    image: "/images/builds/motel-caloundra.webp",
+  },
+  {
+    name: "Southport Shores Motel",
+    domain: "southportshoresmotel.com.au",
+    href: "https://southportshoresmotel.com.au/",
+    image: "/images/builds/southport-shores.webp",
+  },
+  {
+    name: "Centrepoint Motel",
+    domain: "centrepointmotel.com",
+    href: "https://centrepointmotel.com/",
+    image: "/images/builds/centrepoint.webp",
+  },
+  {
+    name: "Melbourne Airport Motel",
+    domain: "melbourneairportmotel.com.au",
+    href: "https://melbourneairportmotel.com.au/",
+    image: "/images/builds/melbourne-airport.webp",
+  },
+  {
+    name: "123 on Delany",
+    domain: "123ondelaney.com.au",
+    href: "https://123-on-delany.netlify.app/",
+    image: "/images/builds/123-on-delany.webp",
+    status: "In development",
+  },
+  {
+    name: "Crossroads Ecomotel",
+    domain: "ecomotel.com.au",
+    href: "https://ecomotel.com.au/",
+    image: "/images/builds/ecomotel.webp",
+  },
+];
+
 ---
 
 <BaseLayout
   title="Motel Website Design | Stop Donating 15% to Booking.com"
-  description="Websites designed for Australian Motels. DIY Website Builder from $495, or fully built packages from $3550.00"
+  description="High-performance motel websites for Australian motels. A full build from $2,950 + GST, with an on-going cost of $29 per month."
   hideFooterCta
 >
 
@@ -143,12 +153,6 @@ const jsonLd = {
               class="px-7 py-3.5 bg-[#4A554E] text-white text-base font-medium rounded-lg hover:bg-[#3d4640] transition-colors shadow-sm"
             >
               Request a Website Audit
-            </a>
-            <a
-              href="#pricing"
-              class="px-7 py-3.5 bg-white border border-stone-200 text-stone-900 text-base font-medium rounded-lg hover:bg-stone-50 transition-colors shadow-sm"
-            >
-              View Packages
             </a>
           </div>
 
@@ -274,6 +278,45 @@ const jsonLd = {
     </div>
   </section>
 
+  <section id="recent-builds" class="bg-[#F9F9F8] py-16 md:py-20 border-b border-stone-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-3xl md:text-4xl font-semibold text-stone-900 tracking-tight mb-10">
+        Recent Website Builds
+      </h2>
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {recentBuilds.map((build) => (
+          <a
+            href={build.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="group block bg-white rounded-2xl border border-stone-200 overflow-hidden hover:border-stone-300 transition-colors"
+          >
+            <div class="relative aspect-[16/10] overflow-hidden bg-stone-100">
+              <img
+                src={build.image}
+                alt={`${build.name} website`}
+                width="1200"
+                height="750"
+                class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-[1.02]"
+                loading="lazy"
+                decoding="async"
+              />
+              {build.status && (
+                <span class="absolute top-3 left-3 inline-flex items-center rounded-full bg-stone-900/90 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-white">
+                  {build.status}
+                </span>
+              )}
+            </div>
+            <div class="px-5 py-4">
+              <p class="font-semibold text-stone-900">{build.name}</p>
+              <p class="text-sm text-stone-500 mt-0.5">{build.domain}</p>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
   <!-- ═══════════════════════════════════════════
        PARTNER GRID
   ═══════════════════════════════════════════ -->
@@ -349,7 +392,7 @@ const jsonLd = {
             The 1-Second Speed Tax
           </h2>
           <p class="text-stone-500 leading-relaxed mb-4">
-            Website speed is not a "technicality" — it is a conversion killer. Industry data for 2026 is clear: a 1-second increase in website load time costs you a 7% loss in direct booking conversions.
+            Website speed is not a "technicality" — it is a conversion killer. Industry data for 2027 is clear: a 1-second increase in website load time costs you a 7% loss in direct booking conversions.
           </p>
           <p class="text-stone-500 leading-relaxed">
             If your site is heavy or outdated, you are effectively paying a 7% tax on your own revenue before a guest even sees your rooms. We build using high-speed, clean-code architecture to ensure your site loads instantly on mobile, where 70% of your visitors are. Our websites are built with class-leading performance standards.
@@ -480,7 +523,7 @@ const jsonLd = {
             { metric: "GuestPoint", sub: "PMS Integration" },
             { metric: "Little Hotelier", sub: "PMS Integration" },
             { metric: "Schema", sub: "AI Fact Layer" },
-            { metric: "$40/mo", sub: "Hosting & Security" },
+            { metric: "$29/mo", sub: "On-going Cost" },
           ].map(({ metric, sub }) => (
             <div class="bg-gradient-to-br from-[#4A554E] to-stone-900 text-white rounded-2xl p-6 flex flex-col justify-between min-h-[120px]">
               <p class="text-base font-bold leading-tight">{metric}</p>
@@ -548,146 +591,60 @@ const jsonLd = {
       <div class="max-w-2xl mb-6">
         <span class="text-xs font-bold uppercase tracking-widest text-[#4A554E] mb-3 block">Investment</span>
         <h2 class="text-3xl md:text-4xl font-semibold text-stone-900 tracking-tight mb-4">
-          Choose your starting point.
+          Direct Booking Website
         </h2>
         <p class="text-lg text-stone-500 leading-relaxed">
           Every build is backed by a sub 2-second load time guarantee. An additional 1s of load time costs you 7% in direct bookings — we eliminate that tax from day one.
         </p>
       </div>
 
-      <!-- Peace of Mind banner -->
-      <div class="mb-10 bg-[#F9F9F8] border border-stone-200 rounded-2xl px-6 py-5 flex flex-col sm:flex-row sm:items-center gap-4">
-        <div class="flex-shrink-0 h-10 w-10 rounded-full bg-[#4A554E]/10 flex items-center justify-center">
-          <svg class="h-5 w-5 text-[#4A554E]" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-            <path fill-rule="evenodd" d="M10 1a4.5 4.5 0 00-4.5 4.5V9H5a2 2 0 00-2 2v6a2 2 0 002 2h10a2 2 0 002-2v-6a2 2 0 00-2-2h-.5V5.5A4.5 4.5 0 0010 1zm3 8V5.5a3 3 0 10-6 0V9h6z" clip-rule="evenodd"/>
-          </svg>
-        </div>
+      <div class="mb-8 bg-[#F9F9F8] border border-stone-200 rounded-2xl px-6 py-5 flex flex-col sm:flex-row sm:items-center gap-4">
         <div class="flex-1">
-          <p class="text-sm font-semibold text-stone-900 mb-0.5">Every package includes the $40/mo Peace of Mind subscription.</p>
+          <p class="text-sm font-semibold text-stone-900 mb-0.5">On-going Cost $29/Month.</p>
           <p class="text-sm text-stone-500">Covers: Hosting &middot; Managed Backups &middot; 24/7 Security Updates &middot; Professional Content Updates (photos, prices &amp; promos) &mdash; so you never have to touch the tech.</p>
         </div>
         <div class="flex-shrink-0">
-          <span class="inline-block text-sm font-bold text-[#4A554E] bg-[#4A554E]/10 px-4 py-2 rounded-lg whitespace-nowrap">$40/mo included</span>
+          <span class="inline-block text-sm font-bold text-[#4A554E] bg-[#4A554E]/10 px-4 py-2 rounded-lg whitespace-nowrap">$29/month</span>
         </div>
       </div>
 
-      <!-- Three tier cards -->
-      <div class="grid gap-6 lg:grid-cols-3 items-start">
-
-        <!-- Tier 1: Website Update -->
-        <div class="bg-white rounded-2xl border-2 border-stone-200 p-8 shadow-sm flex flex-col">
-          <div class="mb-6">
-            <p class="text-xs font-bold uppercase tracking-widest text-stone-400 mb-2">Tier 01</p>
-            <h3 class="text-xl font-bold text-stone-900 tracking-tight mb-1">Website Update</h3>
-            <p class="text-sm text-[#4A554E] font-semibold italic">&ldquo;Quick Wins, Fast.&rdquo;</p>
-          </div>
-          <div class="mb-6 pb-6 border-b border-stone-100">
-            <div class="flex items-end gap-1.5">
-              <span class="text-4xl font-bold text-stone-900">$150</span>
-              <span class="text-stone-400 text-sm mb-1.5">inc. GST</span>
+      <div class="rounded-2xl border-2 border-stone-200 bg-white overflow-hidden">
+        <div class="grid lg:grid-cols-2">
+          <div class="p-8 md:p-10 flex flex-col border-b lg:border-b-0 lg:border-r border-stone-200">
+            <h3 class="text-2xl font-bold text-stone-900 tracking-tight mb-1">Direct Booking Website</h3>
+            <p class="text-sm text-[#4A554E] font-semibold italic">Increase direct guest bookings</p>
+            <div class="mt-8 mb-6 pb-6 border-b border-stone-100">
+              <div class="flex items-end gap-2">
+                <span class="text-5xl font-bold text-stone-900">$2,950</span>
+                <span class="text-stone-500 text-base mb-1.5">+ GST</span>
+              </div>
+              <p class="text-stone-500 text-sm mt-2 font-medium">50% upfront &middot; 50% on completion</p>
+              <p class="text-stone-500 text-sm mt-0.5">On-going Cost $29/Month</p>
             </div>
-            <p class="text-stone-500 text-sm mt-1 font-medium">100% upfront</p>
-            <p class="text-stone-400 text-sm mt-0.5">+ $40/mo Peace of Mind</p>
-          </div>
-          <p class="text-sm text-stone-500 leading-relaxed mb-6">
-            A focused update to your existing site &mdash; speed injection, mobile fixes, and conversion alignment so you stop bleeding bookings today.
-          </p>
-          <ul class="space-y-3 flex-grow mb-8">
-            {[
-              { label: 'Speed Injection', desc: 'Faster website = more direct bookings.' },
-              { label: 'Improve Conversion', desc: 'Optimising existing pages for more direct bookings.' },
-              { label: 'Clean up Errors', desc: 'Removing old errors or broken parts.' },
-              { label: 'Mobile Friendly', desc: 'Make sure guests can easily book on mobile.' },
-              { label: 'Timeline', desc: '1&ndash;2 Weeks.' },
-            ].map(({ label, desc }) => (
-              <li class="flex items-start gap-3">
-                <span class="mt-0.5 h-5 w-5 flex-shrink-0 flex items-center justify-center rounded-full bg-[#4A554E]/10">
-                  <svg class="h-3 w-3 text-[#4A554E]" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                </span>
-                <p class="text-sm text-stone-600"><span class="font-semibold text-stone-900">{label}:</span> <span set:html={desc}></span></p>
-              </li>
-            ))}
-          </ul>
-          <a
-            href="/contact/?topic=Website+Update"
-            class="w-full inline-flex items-center justify-center px-6 py-3.5 bg-white border-2 border-[#4A554E] text-[#4A554E] text-sm font-semibold rounded-lg hover:bg-[#4A554E] hover:text-white transition-colors"
-          >
-            Contact Us
-          </a>
-        </div>
-
-        <!-- Tier 2: The DIY Motel Site Builder — Most Popular -->
-        <div class="relative bg-gradient-to-br from-stone-900 to-[#4A554E] rounded-2xl p-8 shadow-xl flex flex-col">
-          <div class="absolute -top-3.5 left-6 inline-flex items-center gap-1.5 bg-[#4A554E] border border-white/20 text-white text-[10px] font-bold uppercase tracking-widest px-4 py-1.5 rounded-full shadow-md">
-            <svg class="h-3 w-3" viewBox="0 0 12 12" fill="none"><path d="M6 1l1.5 3 3.5.5-2.5 2.5.5 3.5L6 9l-3 1.5.5-3.5L1 4.5 4.5 4z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>
-            Most Popular
-          </div>
-          <div class="mb-6">
-            <p class="text-xs font-bold uppercase tracking-widest text-stone-300 mb-2">Tier 02</p>
-            <h3 class="text-xl font-bold text-white tracking-tight mb-1">The DIY Motel Site Builder</h3>
-            <p class="text-sm text-stone-300 font-semibold italic">&ldquo;Learn It. Build It. Own It.&rdquo;</p>
-          </div>
-          <div class="mb-6 pb-6 border-b border-white/10">
-            <div class="flex items-end gap-1.5">
-              <span class="text-4xl font-bold text-white">$495</span>
-              <span class="text-stone-300 text-sm mb-1.5">once</span>
+            <p class="text-sm text-stone-500 leading-relaxed">
+              A ground-up build on our standardised, high-conversion motel architecture &mdash; purpose-built for the 2027 hospitality landscape. No bespoke coding delays, no guesswork. Just a proven framework that turns lookers into bookers.
+            </p>
+            <div class="mt-8 flex flex-col sm:flex-row lg:flex-col gap-3">
+              <a
+                href="https://buy.stripe.com/cNi3cvaMP9TL9KP9xx6Zy0f"
+                class="inline-flex items-center justify-center px-6 py-3.5 bg-[#4A554E] text-white text-sm font-semibold rounded-lg hover:bg-[#3d4640] transition-colors shadow-sm"
+              >
+                Get Started &mdash; Pay 50% Now
+              </a>
+              <a
+                href="#recent-builds"
+                class="inline-flex items-center justify-center px-6 py-3.5 bg-white border-2 border-[#4A554E] text-[#4A554E] text-sm font-semibold rounded-lg hover:bg-[#4A554E] hover:text-white transition-colors"
+              >
+                See recent website builds
+              </a>
             </div>
-            <p class="text-stone-400 text-sm mt-1">+ $40/mo care plan &mdash; hosting, security &amp; backups</p>
           </div>
-          <p class="text-sm text-stone-300 leading-relaxed mb-6">
-            Designed for the tech-savvy on-site manager to execute. You get our high-performance motel framework, a guided builder tool, and our
-            <a href="/motel-seo/" class="text-white font-medium hover:underline">Website SEO Course</a>
-            &mdash; place your own content, learn the marketing, and launch a site that rivals a $3k+ build.
-          </p>
-          <ul class="space-y-3 flex-grow mb-8">
-            {[
-              { label: 'Battle-Tested Motel Framework', desc: 'Same high-speed architecture used in our professional builds.' },
-              { label: 'Guided Website Builder', desc: 'Step-by-step content entry with a live preview of your site.' },
-              { label: 'No Experience Required', desc: 'Learn the marketing that drives direct bookings.' },
-              { label: 'Lightning Fast &amp; Mobile First', desc: 'Sub-second load times, built for the guest on their phone.' },
-              { label: 'You Control the Content', desc: 'Update it yourself &mdash; no developer costs.' },
-            ].map(({ label, desc }) => (
-              <li class="flex items-start gap-3">
-                <span class="mt-0.5 h-5 w-5 flex-shrink-0 flex items-center justify-center rounded-full bg-white/10">
-                  <svg class="h-3 w-3 text-white" viewBox="0 0 12 12" fill="none"><path d="M2 6l3 3 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                </span>
-                <p class="text-sm text-stone-200"><span class="font-semibold text-white" set:html={label}></span> <span set:html={desc}></span></p>
-              </li>
-            ))}
-          </ul>
-          <a
-            href="https://buy.stripe.com/8x27sL6wz8PH0af4dd6Zy0h"
-            class="w-full inline-flex items-center justify-center px-6 py-3.5 bg-white text-[#4A554E] text-sm font-semibold rounded-lg hover:bg-stone-100 transition-colors shadow-sm"
-          >
-            Get Started &mdash; $495
-          </a>
-        </div>
-
-        <!-- Tier 3: The High-Performance New Build -->
-        <div class="relative bg-white rounded-2xl border-2 border-stone-200 p-8 shadow-sm flex flex-col">
-          <span class="absolute -top-3 right-4 inline-flex items-center rounded-full bg-red-600 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-widest text-white">$200 Off &mdash; 7 Days Only</span>
-          <div class="mb-6">
-            <p class="text-xs font-bold uppercase tracking-widest text-stone-400 mb-2">Tier 03</p>
-            <h3 class="text-xl font-bold text-stone-900 tracking-tight mb-1">The High-Performance New Build</h3>
-            <p class="text-sm text-[#4A554E] font-semibold italic">&ldquo;The Battle-Tested Motel Framework&rdquo;</p>
-          </div>
-          <div class="mb-6 pb-6 border-b border-stone-100">
-            <div class="flex items-end gap-1.5">
-              <span class="line-through text-stone-400 text-xl font-normal mr-2">$3,750</span>
-              <span class="text-4xl font-bold text-stone-900">$3,550</span>
-              <span class="text-stone-400 text-sm mb-1.5">inc. GST</span>
-            </div>
-            <p class="text-stone-500 text-sm mt-1 font-medium">50% upfront &middot; 50% on completion</p>
-            <p class="text-stone-400 text-sm mt-0.5">+ $40/mo Peace of Mind</p>
-          </div>
-          <p class="text-sm text-stone-500 leading-relaxed mb-6">
-            A ground-up build on our standardised, high-conversion motel architecture &mdash; purpose-built for the 2026 hospitality landscape. No bespoke coding delays, no guesswork. Just a proven framework that turns lookers into bookers.
-          </p>
-          <ul class="space-y-3 flex-grow mb-8">
+          <ul class="p-8 md:p-10 space-y-5 bg-[#F9F9F8]">
             {[
               { label: 'Standardised Industry Framework', desc: 'Proven architecture refined across dozens of motel builds &mdash; speed, reliability, results.' },
               { label: 'Local SEO Foundation', desc: "Optimised for &lsquo;Accommodation [Your Town]&rsquo; and high-intent search terms." },
-              { label: 'Direct Booking Integration', desc: 'Native Little Hotelier, GuestPoint, or RMS sync built in.' },
+              { label: 'Direct Booking Integration', desc: 'Little Hotelier, GuestPoint, RMS, Abode, Newbook, and Resly sync built in.' },
+              { label: 'Optimised for AI Visibility', desc: 'On Gemini and Claude.' },
               { label: 'Revenue-Ready From Day One', desc: 'Social proof, trust signals and conversion architecture included.' },
               { label: 'Timeline', desc: '2&ndash;4 Weeks.' },
             ].map(({ label, desc }) => (
@@ -699,28 +656,13 @@ const jsonLd = {
               </li>
             ))}
           </ul>
-          <a
-            href="https://ecomotel.com.au"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="w-full inline-flex items-center justify-center px-6 py-3.5 bg-white border-2 border-[#4A554E] text-[#4A554E] text-sm font-semibold rounded-lg hover:bg-[#4A554E] hover:text-white transition-colors mb-3"
-          >
-            See a Recent Client Build &rarr;
-          </a>
-          <a
-            href="https://buy.stripe.com/cNi3cvaMP9TL9KP9xx6Zy0f"
-            class="w-full inline-flex items-center justify-center px-6 py-3.5 bg-[#4A554E] text-white text-sm font-semibold rounded-lg hover:bg-[#3d4640] transition-colors shadow-sm"
-          >
-            Get Started &mdash; Pay 50% Now
-          </a>
         </div>
-
       </div>
 
       <!-- Trust footer row -->
       <div class="mt-10 pt-8 border-t border-stone-100 flex flex-col md:flex-row items-center justify-between gap-4">
         <p class="text-xs text-stone-400 text-center md:text-left">
-          ABN: 53 690 759 132 &middot; All prices in AUD inc. GST
+          ABN: 53 690 759 132 &middot; Build price is $2,950 + GST
         </p>
         <p class="text-xs text-stone-500 italic text-center md:text-right max-w-md">
           &ldquo;Founded on decades of frontline hospitality grit. We&apos;ve cleaned the rooms; now we fill them.&rdquo;
@@ -729,8 +671,6 @@ const jsonLd = {
 
     </div>
   </section>
-
-  <!-- DIY section absorbed into Tier 2 pricing card above -->
 
   <!-- ═══════════════════════════════════════════
        LEAD GENERATION FORM
@@ -857,7 +797,7 @@ const jsonLd = {
           },
           {
             q: "How much does it cost to maintain, and how long does it take?",
-            a: "We pride ourselves on transparent, operational costs. Hosting and technical security are managed for $40 per month. A standard high-conversion build has an estimated duration of 4 weeks, ensuring you move from a leak to a lead in just one month."
+            a: "The on-going cost is $29 per month. That covers hosting, backups, security updates, and content updates. A standard high-conversion build takes about 4 weeks."
           },
         ].map(({ q, a }) => (
           <details class="group rounded-xl border border-stone-200 bg-white p-4">

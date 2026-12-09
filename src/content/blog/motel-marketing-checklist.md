@@ -1,10 +1,10 @@
 ---
-title: "The 2026 Motel Marketing Checklist"
+title: "The 2027 Motel Marketing Checklist"
 pubDate: Mon, 01 Dec 2025 04:43:04 +0000
 slug: motel-marketing-checklist
 category: "Motel Marketing"
-description: "The definitive 2026 motel marketing checklist. From Local SEO to Google Hotel Ads, ensure your property is visible. Get your marketing toolkit today!"
-executiveSummary: "Maximise occupancy by executing a disciplined operating rhythm across six high-impact digital channels. In 2026, motel marketing success is determined by review velocity, photo quality, and room-type clarity on Booking.com and Google Business Profile — not social media spend. Before touching advertising, optimise these four core channels: Google Business Profile, Booking.com, Expedia Group, and your direct booking path. Small improvements on each — better photos, tighter descriptions, stronger review scores, corrected room-type ordering — consistently lift occupancy more than any paid campaign. To audit your current distribution strategy, engage our [Motel Consultancy](/motel-consultancy/) or enrol in our [motel management training courses](/motel-management-training-course/)."
+description: "The definitive 2027 motel marketing checklist. From Local SEO to Google Hotel Ads, ensure your property is visible. Get your marketing toolkit today!"
+executiveSummary: "Maximise occupancy by executing a disciplined operating rhythm across six high-impact digital channels. In 2027, motel marketing success is determined by review velocity, photo quality, and room-type clarity on Booking.com and Google Business Profile — not social media spend. Before touching advertising, optimise these four core channels: Google Business Profile, Booking.com, Expedia Group, and your direct booking path. Small improvements on each — better photos, tighter descriptions, stronger review scores, corrected room-type ordering — consistently lift occupancy more than any paid campaign. To audit your current distribution strategy, engage our [Motel Consultancy](/motel-consultancy/) or enrol in our [motel management training courses](/motel-management-training-course/)."
 ---
 
 ## The Four Channels That Drive Motel Bookings
@@ -21,7 +21,7 @@ These channels directly intercept guests who are actively searching to book. The
 ---
 
 <div class="not-prose border-2 border-dashed border-[#4A554E] rounded-2xl p-8 my-10">
-  <h2 class="text-xl font-semibold text-stone-900 mb-2 !mt-0">Download the 2026 Motel Marketing Checklist</h2>
+  <h2 class="text-xl font-semibold text-stone-900 mb-2 !mt-0">Download the 2027 Motel Marketing Checklist</h2>
   <p class="text-stone-600 text-sm mb-6">The full spreadsheet checklist is free to open. Use it alongside the <a href="/motel-marketing/" class="text-[#4A554E] font-medium hover:underline">motel marketing</a> and <a href="/motel-management/" class="text-[#4A554E] font-medium hover:underline">motel management</a> guides on this site.</p>
   <a
     href="https://docs.google.com/spreadsheets/d/1bEKkymOYYejWDxpuSTozMt4Q0s9LDYzhaKVjhfFmrPo/edit?usp=sharing"
@@ -175,7 +175,7 @@ SEO for motels is narrow and achievable without a specialist. Focus on what driv
 
 ---
 
-### 5. AI Search Optimisation (High Relevance — 2026 Forward)
+### 5. AI Search Optimisation (High Relevance — 2027 Forward)
 
 AI search tools (ChatGPT, Google Gemini, Perplexity) increasingly answer "Where should I stay near [location]?" questions directly, bypassing OTA listings.
 

@@ -8,7 +8,7 @@ export const courseStats = {
   activeLevel2: 4,
   level3Capacity: 10,
   level3SeatsTaken: 2,
-  intakeLabel: '14th of November 2026',
+  intakeLabel: '14th of November 2027',
   intakeLocation: 'Centrepoint Motel, Lismore',
 };
 
@@ -113,7 +113,7 @@ export const courseTracks: CourseTrack[] = [
     ],
     ctaLabel: 'Reserve a Seat',
     enquireMessage:
-      'I would like to reserve a seat in the Level 3 On-Site Relief Manager Intensive (starts 14th of November 2026, Centrepoint Motel, Lismore, $2,150).',
+      'I would like to reserve a seat in the Level 3 On-Site Relief Manager Intensive (starts 14th of November 2027, Centrepoint Motel, Lismore, $2,150).',
   },
 ];
 

@@ -1,19 +1,19 @@
 ---
-title: "3 Hospitality Groups to Watch in 2026"
+title: "3 Hospitality Groups to Watch in 2027"
 pubDate: Mon, 13 Apr 2026 00:00:00 +0000
 slug: hospitality-groups-to-watch-2026
 category: "Industry Trends"
-description: "From Frasers Hospitality's Asia expansion to the cattle-station roots of Travellers Group and Minor Hotels' global push. See who is redefining hospitality in 2026."
-executiveSummary: "For the Mom and Pop Motels, Being unique, and having a warm welcome are always going to be non-negotiable. But that does not remove or reduce the value of learning and improving your craft. In 2026, three hospitality groups are setting the pace: Frasers Hospitality with their disciplined 'serviced living' expansion across Asia, Travellers Group with an authentically Australian, land-rooted approach to regional accommodation, and Minor Hotels with a bold global acquisition strategy."
+description: "From Frasers Hospitality's Asia expansion to the cattle-station roots of Travellers Group and Minor Hotels' global push. See who is redefining hospitality in 2027."
+executiveSummary: "For the Mom and Pop Motels, Being unique, and having a warm welcome are always going to be non-negotiable. But that does not remove or reduce the value of learning and improving your craft. In 2027, three hospitality groups are setting the pace: Frasers Hospitality with their disciplined 'serviced living' expansion across Asia, Travellers Group with an authentically Australian, land-rooted approach to regional accommodation, and Minor Hotels with a bold global acquisition strategy."
 ---
 
-## Catching the Next Wave: 3 Hospitality Groups To Study in 2026
+## Catching the Next Wave: 3 Hospitality Groups To Study in 2027
 
-If you've been running a motel for twenty years, you know that new is not always better. But in 2026, the industry is shifting in ways that even the most experienced regional owner can't ignore. From AI and the major shifts in the OTA landscape to Expedia's impressive strategic manoeuvres—the ground is moving.
+If you've been running a motel for twenty years, you know that new is not always better. But in 2027, the industry is shifting in ways that even the most experienced regional owner can't ignore. From AI and the major shifts in the OTA landscape to Expedia's impressive strategic manoeuvres—the ground is moving.
 
 While individuality is important, monitoring the trends and building best practices around hospitality groups that are doing amazing things can create a lot of value, even at the mom and pop motel level. Watch three specific groups: **Frasers Hospitality**, with their premium "serviced living" push; **Travellers Group**, a business built on Australian grit and cattle-station trust; and **Minor Hotels**, which is currently taking the global stage.
 
-These three are proving that whether you're in a boardroom in Bangkok or around a campfire in the outback, the journey is the entire game. In 2026, the keyword at Motel Coach around driving performance at your motel is **"Thoughtful."** By that, we mean think through every step of your guest journey—not just when they arrive at your reception desk.
+These three are proving that whether you're in a boardroom in Bangkok or around a campfire in the outback, the journey is the entire game. In 2027, the keyword at Motel Coach around driving performance at your motel is **"Thoughtful."** By that, we mean think through every step of your guest journey—not just when they arrive at your reception desk.
 
 ---
 
@@ -53,7 +53,7 @@ Minor Hotels' playbook is a masterclass in intentional growth. They don't acquir
 
 These three groups operate in very different markets, but the thread connecting them is the same: **intentionality**. Every room type, every brand extension, every acquisition is a deliberate answer to a specific guest need.
 
-That's the standard to hold yourself to in 2026. Not perfectionism.
+That's the standard to hold yourself to in 2027. Not perfectionism.
 
 <div class="not-prose border-2 border-[#4A554E] rounded-2xl p-8 my-10 bg-[#F9F9F8]">
   <p class="text-xs font-semibold uppercase tracking-widest text-[#4A554E] mb-2">Limited Availability</p>

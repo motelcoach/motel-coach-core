@@ -20,7 +20,7 @@ TripAdvisor’s algorithm is built on three specific metrics. If you lack even o
 
 1.  **Quality (The "Bubble" Rating):** While 5-bubble reviews are the goal, the algorithm looks for consistency. A steady stream of 4-bubble reviews is mathematically superior to a volatile mix of 1s and 5s. In [motel management](/motel-management/), consistency is the ultimate trust signal.
     
-2.  **Recency (The "Freshness" Factor):** This is where most motels fail. A glowing review from 2022 is almost worthless in 2026. The algorithm weights new reviews more heavily. If you haven't received a review in two weeks, your "relevance" score drops, and so does your rank.
+2.  **Recency (The "Freshness" Factor):** This is where most motels fail. A glowing review from 2022 is almost worthless in 2027. The algorithm weights new reviews more heavily. If you haven't received a review in two weeks, your "relevance" score drops, and so does your rank.
     
 3.  **Quantity (Statistical Significance):** You need a critical mass of reviews to prove your "Quality" score isn't a fluke. A higher volume of reviews provides the algorithm with the "Certainty" it needs to push you to the top of the local list.
     

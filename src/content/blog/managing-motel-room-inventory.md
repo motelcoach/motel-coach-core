@@ -1,9 +1,9 @@
 ---
-title: "Motel Inventory Management: The 2026 Revenue & Yield Guide"
+title: "Motel Inventory Management: The 2027 Revenue & Yield Guide"
 pubDate: 2026-02-13
 slug: managing-motel-room-inventory
 category: "Motel Management"
-description: "The 2026 guide to yield and inventory management. Maximize your ADR and stop leaking revenue to OTAs. Secure your spot in the Revenue Course Waitlist."
+description: "The 2027 guide to yield and inventory management. Maximize your ADR and stop leaking revenue to OTAs. Secure your spot in the Revenue Course Waitlist."
 executiveSummary: "Maximise your total yield by preventing \"early sell-outs\" that block high-value, multi-night bookings. Effective inventory control requires a shift from filling beds to protecting your booking window through Minimum Length of Stay (MLOS) restrictions, Closed to Arrival (CTA) fences, and tiered rate reviews. By identifying demand spikes 30 to 90 days out, you use peak demand to fill quiet shoulder dates. To audit your current distribution strategy and automate these controls, engage our [Motel Consultancy](/motel-consultancy/) or enrol in our [motel management training courses](/motel-management-training-course/)."
 ---
 

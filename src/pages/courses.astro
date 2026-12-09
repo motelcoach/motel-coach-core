@@ -22,22 +22,13 @@ const courses = [
     priceFrom: 'From $475',
   },
   {
-    slug: 'motel-marketing',
-    title: 'Learn Motel Marketing',
-    description: 'Direct booking funnels and breaking OTA dependency. Turn your website into a capital asset that compounds your margin.',
-    format: 'Self-Paced Video',
-    badge: '03',
-    waitlist: true,
-    waitlistHref: '/motel-marketing-course/',
-  },
-  {
     slug: 'motel-revenue-management-course',
     title: 'Learn Revenue Management',
     description: 'Dynamic pricing, yield optimization, and margin expansion. Stop leaving money on the table with institutional-grade revenue discipline.',
     format: 'Interactive',
-    badge: '04',
+    badge: '03',
     waitlist: false,
-    hidePrice: true,
+    priceFrom: '$149',
     showCertificate: false,
   },
 ];
@@ -88,14 +79,14 @@ const courses = [
   <!-- 2. The Course Grid -->
   <section class="w-full bg-[#F9F9F8] py-16 md:py-24 border-y border-stone-200">
     <div class="max-w-6xl mx-auto px-6">
-      <div class="grid md:grid-cols-2 gap-6">
+      <div class="grid lg:grid-cols-3 gap-6">
         {courses.map((course) => {
           const href = course.href ?? (course.waitlist ? (course.waitlistHref ?? `/contact/?waitlist=${course.slug}`) : `/${course.slug}/`);
           const ctaText = course.cta ?? (course.waitlist ? 'Join Waitlist' : 'View Curriculum');
           return (
             <a
               href={href}
-              class="group block bg-white border border-stone-200 rounded-xl p-8 shadow-sm hover:shadow-lg hover:border-stone-300 transition-all duration-200"
+              class="group flex h-full flex-col bg-white border border-stone-200 rounded-xl p-8 shadow-sm hover:shadow-lg hover:border-stone-300 transition-all duration-200"
               data-reveal="up"
             >
               <div class="flex items-start justify-between gap-4 mb-6">
@@ -132,7 +123,7 @@ const courses = [
                   </span>
                 </div>
               )}
-              <span class="inline-flex items-center gap-1.5 text-sm font-medium text-[#4A554E] group-hover:text-[#3d4640] transition-colors">
+              <span class="mt-auto inline-flex items-center gap-1.5 text-sm font-medium text-[#4A554E] group-hover:text-[#3d4640] transition-colors">
                 {ctaText}
                 <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 transition-transform group-hover:translate-x-0.5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
                   <path fill-rule="evenodd" d="M12.293 5.293a1 1 0 011.414 0l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-2.293-2.293a1 1 0 010-1.414z" clip-rule="evenodd" />

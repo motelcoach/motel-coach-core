@@ -18,7 +18,7 @@ If you are searching for a motel manager wanted solution, you are likely overwor
 The traditional way of finding a manager—posting an ad on a generic job board and hoping for the best—is broken. You end up with 200 resumes from people who "love to travel" but have zero understanding of motel management or financial accountability. You aren't looking for a guest-service robot; you are looking for someone to protect your multi-million dollar investment.
 
 ## The Myth of the "Hard-Working Couple"
-In the 40+ owner demographic, there is a dangerous nostalgia for the "hard-working couple" who just rolls up their sleeves. Hard work is a baseline requirement, not a skill set. In 2026, a manager who doesn't understand motel marketing and digital distribution is effectively a liability.
+In the 40+ owner demographic, there is a dangerous nostalgia for the "hard-working couple" who just rolls up their sleeves. Hard work is a baseline requirement, not a skill set. In 2027, a manager who doesn't understand motel marketing and digital distribution is effectively a liability.
 
 If your new hire cannot manage yield, optimize your ADR (Average Daily Rate), and reduce your reliance on high-commission OTAs, they are costing you more than their salary. They are eating your profit.
 

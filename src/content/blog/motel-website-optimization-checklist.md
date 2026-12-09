@@ -11,14 +11,14 @@ executiveSummary: "Maximise your motels direct booking revenue, and increase you
 
 <img src="/images/migrated/motel-website-key-statistics.png" alt="Key statistics for motel website performance" width="478" height="260" loading="lazy" decoding="async" style="max-width:100%;height:auto;" />
 
-In 2026, a [**motel or hotel website**](/motel-website-design/) that merely "exists" is an expensive liability for a motel or hotel. As third-party commissions climb, your website’s sole purpose is to convert a browser into a direct booking. If your website doesn't feel as reliable as a clean room and a firm mattress, the guest will go back to the OTA.
+In 2027, a [**motel or hotel website**](/motel-website-design/) that merely "exists" is an expensive liability for a motel or hotel. As third-party commissions climb, your website’s sole purpose is to convert a browser into a direct booking. If your website doesn't feel as reliable as a clean room and a firm mattress, the guest will go back to the OTA.
 
 To win in the current market, your [motel marketing](/motel-marketing/) must be backed by a well thought-out, fast and effective website.
 
 1\. The "Momentum" Metric: Interaction to Next Paint (INP)
 ----------------------------------------------------------
 
-We have moved beyond simple "loading speeds." In 2026, the critical metric is **Interaction to Next Paint (INP)**.
+We have moved beyond simple "loading speeds." In 2027, the critical metric is **Interaction to Next Paint (INP)**.
 
 *   **The Reality:** A traveler sitting in their car at 6:00 PM is stressed. If they tap your "Book Now" button and the screen hangs for 300ms, they assume the site is broken.
     
@@ -34,7 +34,7 @@ If your technical performance is lagging, it’s a symptom of deeper [motel mana
 
 Mobile cart abandonment in the hospitality sector has hit **87.1%**. The primary culprit? The credit card form.
 
-In 2026, a [high-converting **motel website**](/motel-website-design/) must offer one-click payments.
+In 2027, a [high-converting **motel website**](/motel-website-design/) must offer one-click payments.
 
 *   **Apple Pay & Google Pay:** Integrating these can reduce checkout abandonment by up to 25%.
     
@@ -60,7 +60,7 @@ Without this structured data, your property is invisible to the digital assistan
 4\. Visual Storytelling vs. Stock Clichés
 -----------------------------------------
 
-In 2026, "stock-style" photography is a trust-killer. Guests want to see the **Road-Trip Practicalities**:
+In 2027, "stock-style" photography is a trust-killer. Guests want to see the **Road-Trip Practicalities**:
 
 1.  **The Parking Lot:** Can I fit my trailer? Is it well-lit?
     
@@ -71,7 +71,7 @@ In 2026, "stock-style" photography is a trust-killer. Guests want to see the **R
 
 Video walkthroughs on your landing pages can increase conversion rates by up to **80%**. This is where most [motel consultancy](/motel-consultancy/) audits find the biggest "low-hanging fruit."
 
-The 2026 Website Audit Checklist
+The 2027 Website Audit Checklist
 --------------------------------
 
 \[ \] **Speed:** Is your LCP (Largest Contentful Paint) under 1.2 seconds?

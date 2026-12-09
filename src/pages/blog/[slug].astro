@@ -12,6 +12,25 @@ export async function getStaticPaths() {
 const { entry } = Astro.props;
 const { Content } = await entry.render();
 
+function utcDateStamp(date: Date): string {
+  return date.toISOString().slice(0, 10);
+}
+
+function formatAuDate(date: Date): string {
+  return new Intl.DateTimeFormat('en-AU', {
+    day: 'numeric',
+    month: 'long',
+    year: 'numeric',
+    timeZone: 'UTC',
+  }).format(date);
+}
+
+const published = new Date(entry.data.pubDate);
+const modified = new Date(entry.data.updatedDate ?? entry.data.pubDate);
+const publishedIso = utcDateStamp(published);
+const modifiedIso = utcDateStamp(modified);
+const showUpdated = Boolean(entry.data.updatedDate) && modifiedIso !== publishedIso;
+
 function mdLinksToHtml(text: string): string {
   return text.replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2">$1</a>');
 }
@@ -28,14 +47,22 @@ const articleJsonLd = {
   '@type': 'Article',
   headline: entry.data.title,
   description: entry.data.description ?? '',
-  datePublished: new Date(entry.data.pubDate).toISOString(),
-  dateModified: new Date(entry.data.updatedDate ?? entry.data.pubDate).toISOString(),
+  datePublished: published.toISOString(),
+  dateModified: modified.toISOString(),
+  url: new URL(`/blog/${entry.slug}/`, Astro.site).toString(),
+  mainEntityOfPage: new URL(`/blog/${entry.slug}/`, Astro.site).toString(),
   author: { '@type': 'Person', name: 'Benjamin Douglas' },
   publisher: { '@type': 'Organization', name: 'Motel Coach', url: 'https://motelcoach.com.au/' },
 };
 ---
 
-<BaseLayout title={entry.data.seoTitle ?? `${entry.data.title} | Motel Coach`} description={entry.data.seoDescription ?? entry.data.description}>
+<BaseLayout
+  title={entry.data.seoTitle ?? `${entry.data.title} | Motel Coach`}
+  description={entry.data.seoDescription ?? entry.data.description}
+  ogType="article"
+  publishedTime={published.toISOString()}
+  modifiedTime={modified.toISOString()}
+>
   <script type="application/ld+json" slot="head" set:html={JSON.stringify(articleJsonLd)} />
   {entry.data.faqs && (
     <script type="application/ld+json" slot="head" set:html={JSON.stringify({
@@ -52,7 +79,15 @@ const articleJsonLd = {
     <a href="/blog/" class="text-[#4A554E] font-medium text-sm hover:text-stone-900 transition-colors">← Back to Blog</a>
     <article class="mt-8 prose prose-lg prose-stone max-w-none prose-headings:text-stone-900 prose-headings:font-semibold prose-headings:tracking-tight prose-p:text-stone-500 prose-p:leading-relaxed prose-a:text-[#4A554E] prose-a:font-medium hover:prose-a:underline prose-blockquote:border-l-[#4A554E] prose-blockquote:bg-brand-50 prose-blockquote:border-stone-200 [&_ul:has(input[type=checkbox])]:pl-0 [&_li:has(input[type=checkbox])]:list-none [&_li:has(input[type=checkbox])]:flex [&_li:has(input[type=checkbox])]:items-start [&_li:has(input[type=checkbox])]:gap-2 [&_input[type=checkbox]]:mt-1 [&_input[type=checkbox]]:h-4 [&_input[type=checkbox]]:w-4 [&_input[type=checkbox]]:shrink-0 [&_input[type=checkbox]]:accent-[#4A554E] prose-table:w-auto prose-table:mx-auto prose-table:border prose-table:border-stone-200 prose-table:rounded-lg prose-th:bg-[#F9F9F8] prose-th:text-[#4A554E] prose-th:p-4 prose-th:border-b-2 prose-th:border-stone-200 prose-td:p-4 prose-td:border-b prose-td:border-stone-100 prose-tr:last:border-b-0">
       <header class="mb-12">
-        <p class="text-stone-400 text-sm">{new Date(entry.data.pubDate).toDateString()}</p>
+        <p class="text-stone-400 text-sm">
+          Published <time datetime={publishedIso}>{formatAuDate(published)}</time>
+          {showUpdated && (
+            <>
+              <span aria-hidden="true"> · </span>
+              Last updated on <time datetime={modifiedIso}>{formatAuDate(modified)}</time>
+            </>
+          )}
+        </p>
         <h1 class="text-5xl font-semibold text-stone-900 mt-2 tracking-tight">{entry.data.title}</h1>
       </header>
       {entry.data.executiveSummary && (
