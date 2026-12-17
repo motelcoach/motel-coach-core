@@ -1,656 +1,136 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PartnerGrid from '../components/PartnerGrid.astro';
+
+const services = [
+  {
+    href: '#training',
+    title: 'Training for your motel staff',
+    sub: "Upskill your staff to optimise your motel's profitability.",
+  },
+  {
+    href: '#systems',
+    title: 'Motel Operations Support',
+    sub: 'Weekly meeting, guidance and training for your on-site team.',
+  },
+  {
+    href: '#recruitment',
+    title: 'Motel Manager Recruitment',
+    sub: 'Secure strong motel managers for your property.',
+  },
+  {
+    href: '#jobs',
+    title: 'Motel Manager Jobs',
+    sub: 'Get connected with motel owners.',
+  },
+];
 ---
 
 <BaseLayout
-  title="Motel Management Jobs, Training & Relief Roles | Motel Coach"
-  description="Find motel management & relief work, upgrade your skills, and master operational systems. Get expert training and recruitment support today."
+  title="Motel Management Services for Owners and Managers | Motel Coach"
+  description="Motel management services for owners and managers. Staff training, weekly operations support, manager recruitment, and connections to motel owners."
 >
-
-  <!-- SECTION 1: INTENT-TRIAGE HERO -->
-  <section id="hero" class="bg-[#F9F9F8] border-b border-slate-200 pt-24 pb-16">
+  <section id="hero" class="bg-[#F9F9F8] border-b border-stone-200 pt-24 pb-16">
     <div class="max-w-6xl mx-auto px-6">
       <div class="max-w-3xl">
-        <h1 class="text-4xl md:text-6xl font-bold text-[#1E293B] tracking-tight leading-tight text-balance">
-          Motel Management Support
+        <h1 class="text-4xl md:text-6xl font-semibold text-stone-900 tracking-tight leading-tight text-balance">
+          Motel Management Services for Motels
         </h1>
-        <p class="mt-5 text-lg md:text-xl text-slate-500 leading-relaxed max-w-2xl">
-          Choose your support. Three options. Same outcome: a motel that runs on systems&mdash;not stress.
-        </p>
+        <div class="mt-6 mb-2">
+          <div class="elfsight-app-fa3918c4-4da8-42cc-b0d4-d65da9693b10" data-elfsight-app-lazy></div>
+        </div>
       </div>
 
-
-      <!-- Intent-triage 3-card grid -->
-      <div class="mt-12 grid gap-6 grid-cols-1 md:grid-cols-3">
-
-        <a href="#recruitment" class="group flex flex-col rounded-2xl border border-slate-200 bg-white p-7 shadow-sm hover:shadow-md hover:border-[#4A554E] transition-all min-h-[200px]">
-          <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-[#F8FAFC] border border-slate-200 mb-4 group-hover:bg-[#4A554E]/10 transition-colors">
-            <svg class="h-5 w-5 text-[#4A554E]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
-            </svg>
-          </div>
-          <h3 class="text-lg font-bold text-[#1E293B] tracking-tight">Motel Management Recruitment</h3>
-          <p class="mt-2 text-base text-slate-500 leading-relaxed flex-1">
-            For Owners: Secure disciplined, vetted managers to run your property without quality collapsing. Motel Coach can step in and manage your on-site managers.
-          </p>
-          <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-[#4A554E] group-hover:underline underline-offset-4 min-h-[48px] pt-1">
-            Learn More
-            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </span>
-        </a>
-
-        <a href="#systems" class="group flex flex-col rounded-2xl border border-slate-200 bg-white p-7 shadow-sm hover:shadow-md hover:border-[#4A554E] transition-all min-h-[200px]">
-          <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-[#F8FAFC] border border-slate-200 mb-4 group-hover:bg-[#4A554E]/10 transition-colors">
-            <svg class="h-5 w-5 text-[#4A554E]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 17h7M17 14v7"/>
-            </svg>
-          </div>
-          <h3 class="text-lg font-bold text-[#1E293B] tracking-tight">Motel Systems &amp; Operations</h3>
-          <p class="mt-2 text-base text-slate-500 leading-relaxed flex-1">
-            For Owners &amp; Buyers: Stop firefighting. Install repeatable checklists to protect margins and drive direct bookings.
-          </p>
-          <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-[#4A554E] group-hover:underline underline-offset-4 min-h-[48px] pt-1">
-            Learn More
-            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </span>
-        </a>
-
-        <a href="#training" class="group flex flex-col rounded-2xl border border-slate-200 bg-white p-7 shadow-sm hover:shadow-md hover:border-[#4A554E] transition-all min-h-[200px]">
-          <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-[#F8FAFC] border border-slate-200 mb-4 group-hover:bg-[#4A554E]/10 transition-colors">
-            <svg class="h-5 w-5 text-[#4A554E]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/>
-            </svg>
-          </div>
-          <h3 class="text-lg font-bold text-[#1E293B] tracking-tight">Careers &amp; Training</h3>
-          <p class="mt-2 text-base text-slate-500 leading-relaxed flex-1">
-            For Managers and Motel Owners: Access salary data, operational benchmarks, and relief management training.
-          </p>
-          <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-[#4A554E] group-hover:underline underline-offset-4 min-h-[48px] pt-1">
-            Learn More
-            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </span>
-        </a>
-
-      </div>
-    </div>
-  </section>
-
-<div class="w-full bg-white">
-      
-      <PartnerGrid />
-    </div>
-
-  <!-- SECTION 2: BODY SECTIONS -->
-  <div class="bg-[#F9F9F8]">
-    <div class="max-w-4xl mx-auto px-6 divide-y divide-slate-100">
-
-      <!-- Recruitment -->
-      <section id="recruitment" class="py-20">
-        <div class="flex items-center gap-3 mb-6">
-          <span class="text-xs font-bold uppercase tracking-widest text-[#4A554E] bg-[#4A554E]/8 px-3 py-1 rounded-full">For Owners</span>
-        </div>
-        <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] tracking-tight text-balance">
-          Motel Management Recruitment
-        </h2>
-        <p class="mt-5 text-lg text-slate-600 leading-relaxed">
-          Your on-site managers are the big asset or liability for your motel's performance. Hiring the right management is critical to a high-performing motel, and concluding the employment of underperforming managers is equally important.
-        </p>
-        <p class="mt-4 text-lg text-slate-600 leading-relaxed">
-          Motel Coach can support you in the recruitment or removal of on-site motel managers and relief motel managers.
-        </p>
-
-        <ul class="mt-8 space-y-4" role="list">
-          {[
-            'Create job posting',
-            'Reference checked',
-            'Documentation, RSA, Police Check',
-            'Testing — we run target managers through Motel Management Quizzes to gauge capability.',
-            'Training — sometimes the right manager is not quite ready. We can develop your target candidate to get them job-ready.',
-          ].map((item) => (
-            <li class="flex items-start gap-3.5 text-base md:text-lg text-slate-700 leading-relaxed">
-              <svg class="mt-0.5 h-5 w-5 flex-shrink-0 text-emerald-600" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-                <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd"/>
-              </svg>
-              {item}
-            </li>
-          ))}
-        </ul>
-
-        <div class="mt-10">
-          <a href="https://motelcoach.com.au/motel-manager-recruitment/" class="inline-flex items-center justify-center gap-2 min-h-[52px] px-7 py-3.5 rounded-lg bg-[#4A554E] text-white text-base font-semibold shadow-sm hover:bg-[#3d4640] hover:shadow-md transition-all">
-            Motel Manager Recruitment
-            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      <div class="mt-10 grid gap-4 sm:grid-cols-2">
+        {services.map((service) => (
+          <a href={service.href} class="group flex flex-col rounded-2xl border border-stone-200 bg-white p-7 shadow-sm hover:shadow-md hover:border-[#4A554E] transition-all">
+            <p class="text-xl font-semibold text-stone-900 tracking-tight group-hover:text-[#4A554E]">{service.title}</p>
+            <p class="mt-2 text-base text-stone-500 leading-relaxed flex-1">{service.sub}</p>
+            <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-[#4A554E] group-hover:underline underline-offset-4">
+              Learn more
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
           </a>
-        </div>
-      </section>
-
-      <!-- Systems & Operations -->
-      <section id="systems" class="py-20">
-        <div class="flex items-center gap-3 mb-6">
-          <span class="text-xs font-bold uppercase tracking-widest text-[#4A554E] bg-[#4A554E]/8 px-3 py-1 rounded-full">For Owners &amp; Buyers</span>
-        </div>
-        <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] tracking-tight text-balance">
-          Motel Management Systems
-        </h2>
-        <p class="mt-5 text-lg text-slate-600 leading-relaxed">
-          Motel Coach can bring in the systems and train the staff so that your motel performs at the highest level.
-        </p>
-
-        <ul class="mt-8 space-y-4" role="list">
-          {[
-            'Daily arrival systems',
-            'Streamlined process for monitoring and balancing payments and cash.',
-            'Check-in training and customer service best practices',
-            'Housekeeping training, systems, weekly schedules, and routine deep cleans',
-            'Housekeeping wage ratio implementation (the cost per clean is tracked and managed)',
-            'Setting room rates, dynamic rate setup',
-            'Review response, guest complaint follow-up',
-            'Workplace Health and Safety process development',
-          ].map((item) => (
-            <li class="flex items-start gap-3.5 text-base md:text-lg text-slate-700 leading-relaxed">
-              <svg class="mt-0.5 h-5 w-5 flex-shrink-0 text-emerald-600" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-                <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd"/>
-              </svg>
-              {item}
-            </li>
-          ))}
-        </ul>
-
-        <div class="mt-10 rounded-2xl bg-[#F8FAFC] border border-slate-200 p-7">
-          <p class="text-lg text-slate-700 leading-relaxed">
-            A motel that has strong, confident managers has fewer guest complaints, higher guest reviews and more profitability. Motel Coach can provide support to the level you require.
-          </p>
-          <a href="/contact/" class="mt-5 inline-flex items-center justify-center gap-2 min-h-[52px] px-7 py-3.5 rounded-lg bg-[#4A554E] text-white text-base font-semibold shadow-sm hover:bg-[#3d4640] hover:shadow-md transition-all">
-            Contact Us Today
-            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </a>
-        </div>
-      </section>
-
-      <!-- Help Buying a Motel -->
-      <section id="buying" class="py-20">
-        <div class="flex items-center gap-3 mb-6">
-          <span class="text-xs font-bold uppercase tracking-widest text-[#4A554E] bg-[#4A554E]/8 px-3 py-1 rounded-full">For Buyers &amp; Owners</span>
-        </div>
-        <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] tracking-tight text-balance">
-          Help Buying a Motel
-        </h2>
-        <p class="mt-5 text-lg text-slate-600 leading-relaxed">
-          Motel Coach can provide a strategic motel audit of a target motel to help you make the best investment with your capital. Or for Motel Owners, we can provide a full operational audit of your property&apos;s performance and identify opportunities for improvement.
-        </p>
-
-        <div class="mt-6 inline-flex items-center gap-3 rounded-xl border border-amber-200 bg-amber-50 px-5 py-4 text-sm md:text-base font-medium text-amber-900">
-          <svg class="h-5 w-5 flex-shrink-0 text-amber-600" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-            <path fill-rule="evenodd" d="M8.485 2.495c.673-1.167 2.357-1.167 3.03 0l6.28 10.875c.673 1.167-.17 2.625-1.516 2.625H3.72c-1.347 0-2.189-1.458-1.515-2.625L8.485 2.495ZM10 5a.75.75 0 0 1 .75.75v3.5a.75.75 0 0 1-1.5 0v-3.5A.75.75 0 0 1 10 5Zm0 9a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z" clip-rule="evenodd"/>
-          </svg>
-          We allocate 3-days to complete the audit and visit the motel as part of the process.
-        </div>
-
-        <ul class="mt-8 space-y-4" role="list">
-          {[
-            'Understand the trend of demand for accommodation in the town or city.',
-            "Understand the properties' current capability and presence in the market.",
-            'P&L analysis against Property Management System (PMS)',
-            'Analysis of motel traffic: has the motel been pushing paid advertisements to drive additional occupancy in the motel and not reflecting this expenditure in their P&L?',
-            'Analysis of on-site management, property condition',
-            'Opportunity analysis',
-          ].map((item) => (
-            <li class="flex items-start gap-3.5 text-base md:text-lg text-slate-700 leading-relaxed">
-              <svg class="mt-0.5 h-5 w-5 flex-shrink-0 text-emerald-600" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-                <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd"/>
-              </svg>
-              <span set:html={item} />
-            </li>
-          ))}
-        </ul>
-
-        <div class="mt-10 flex flex-col sm:flex-row gap-4">
-          <a href="https://motelcoach.com.au/motel-buyers-audit/" class="inline-flex items-center justify-center gap-2 min-h-[52px] px-7 py-3.5 rounded-lg border-2 border-[#4A554E] text-[#4A554E] text-base font-semibold hover:bg-[#4A554E] hover:text-white transition-all">
-            Motel Buyers Audit
-          </a>
-          <a href="https://motelcoach.com.au/operational-performance-audit/" class="inline-flex items-center justify-center gap-2 min-h-[52px] px-7 py-3.5 rounded-lg bg-[#4A554E] text-white text-base font-semibold shadow-sm hover:bg-[#3d4640] hover:shadow-md transition-all">
-            Operational Performance Audit
-            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-          </a>
-        </div>
-      </section>
-
-      <!-- Training & Careers -->
-      <section id="training" class="py-20">
-        <div class="flex items-center gap-3 mb-6">
-          <span class="text-xs font-bold uppercase tracking-widest text-[#4A554E] bg-[#4A554E]/8 px-3 py-1 rounded-full">For Managers &amp; Owners</span>
-        </div>
-        <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] tracking-tight text-balance">
-          Motel Training &amp; Careers
-        </h2>
-        <p class="mt-5 text-lg text-slate-600 leading-relaxed">
-          Motel Coach provides online and in-person motel management training courses to improve your on-site management team or prepare new managers for their first role.
-        </p>
-        <p class="mt-4 text-lg text-slate-600 leading-relaxed">
-          Our Motel Management Course covers staffing, front desk, housekeeping, maintenance and revenue management. Participants receive a comprehensive library of tools, checklists, scripts and workflows to manage a motel to a high standard.
-        </p>
-
-        <div class="mt-10 grid gap-5 sm:grid-cols-2">
-          {[
-            { label: 'Online Course', title: 'Motel Management Training Course', href: '/motel-management-training-course/', desc: 'Self-paced modules covering every department. Suitable for new and current managers.' },
-            { label: 'Career Resources', title: 'Motel Manager Salary & Career Guide', href: '/blog/how-much-do-motel-managers-make/', desc: 'Understand the industry benchmark salaries, career paths, and expectations.' },
-          ].map((card) => (
-            <a href={card.href} class="group flex flex-col rounded-2xl border border-slate-200 bg-[#F8FAFC] p-6 shadow-sm hover:shadow-md hover:border-[#4A554E] transition-all">
-              <p class="text-xs font-bold uppercase tracking-widest text-[#4A554E]">{card.label}</p>
-              <h3 class="mt-2 text-base font-bold text-[#1E293B] tracking-tight">{card.title}</h3>
-              <p class="mt-2 text-sm text-slate-500 leading-relaxed flex-1">{card.desc}</p>
-              <span class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-[#4A554E] group-hover:underline underline-offset-4 min-h-[40px]">
-                Learn More
-                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-              </span>
-            </a>
-          ))}
-        </div>
-
-        <!-- DEEP GUIDE: What Does a Motel Manager Do? -->
-        <div id="motel-manager-role" class="mt-20 pt-12 border-t border-slate-200">
-          <span class="text-xs font-bold uppercase tracking-widest text-[#4A554E] bg-[#4A554E]/8 px-3 py-1 rounded-full">In-Depth Guide</span>
-          <h3 class="mt-6 text-2xl md:text-3xl font-bold text-[#1E293B] tracking-tight text-balance">
-            What Does a Motel Manager Do?
-          </h3>
-          <p class="mt-5 text-lg text-slate-600 leading-relaxed">
-            You check in guests, resolve complaints, adjust bookings, and fix minor issues while coordinating cleaners, contractors, and arrivals. A key card stops working, a room isn&apos;t ready, a guest arrives early, and an air-conditioner fails &mdash; often within the same hour.
-          </p>
-
-          <div class="mt-6 border-l-4 border-[#4A554E] bg-[#F8FAFC] p-6 rounded-r-lg">
-            <p class="text-sm font-semibold text-[#4A554E] uppercase tracking-widest mb-2">Tip</p>
-            <p class="text-slate-700 leading-relaxed m-0">The keys to success in motel management are problem-solving and effective systems to keep everything organised.</p>
-          </div>
-
-          <p class="mt-6 text-lg text-slate-600 leading-relaxed">
-            You manage housekeeping standards, step in when staff are short, monitor payments and daily balances, organise repairs, and keep rooms available for sale. Group bookings, <a href="/motel-marketing/" class="text-[#4A554E] font-semibold underline underline-offset-4 decoration-[#4A554E]/40 hover:decoration-[#4A554E] transition-colors">marketing tasks</a>, online reviews, and maintenance all compete for attention &mdash; especially on busy arrival days.
-          </p>
-
-          <p class="mt-4 text-lg text-slate-600 leading-relaxed">
-            The work isn&apos;t difficult because tasks are complex &mdash; it&apos;s difficult because everything happens at once, and decisions can&apos;t wait. For some people, that variety is energising. For others, it&apos;s exhausting.
-          </p>
-        </div>
-
-        <!-- The 5 Core Responsibilities -->
-        <div class="mt-16">
-          <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] tracking-tight text-balance">
-            The 5 Core Responsibilities of a Motel Manager
-          </h3>
-
-          <div class="mt-8 space-y-6">
-            {[
-              {
-                num: '1',
-                title: 'Front Office & Guest Management',
-                intro: 'You control the guest experience from booking to departure. The motel industry has evolved in the past 10 years, where having more technical and online expertise is highly beneficial.',
-                items: [
-                  'Check-ins and check-outs',
-                  'Handling late arrivals and early departures',
-                  'Room changes and special requests',
-                  'Complaints and conflict resolution',
-                  'Managing online reviews',
-                  'Phone and email enquiries',
-                  'Walk-in sales',
-                ],
-              },
-              {
-                num: '2',
-                title: 'Housekeeping Coordination',
-                intro: 'Clean rooms are the foundation of a motel; without them, you will never run a successful motel. They are the cornerstone to repeat clientele, high-quality reviews, and stronger room rates.',
-                items: [
-                  'Recruiting cleaners',
-                  'Training cleaning standards',
-                  'Inspecting rooms',
-                  'Managing time pressure on arrival days',
-                  'Handling staff absences',
-                  'Laundry flow and linen stock control',
-                ],
-                outro: 'As a motel manager, the skill is in getting the housekeeping team to perform at a high level and maintaining that team. Housekeeping staff are high-turnover and can be a difficult department to develop.',
-              },
-              {
-                num: '3',
-                title: 'Maintenance & Property Control',
-                intro: 'Most motels do not have an on-site tradesperson. Motel maintenance is about having schedules to keep things in good condition and building good relationships with local trades so you can turn room issues around quickly when required.',
-                items: [
-                  'Small repairs (remotes, locks, leaks, batteries)',
-                  'Scheduling contractors',
-                  'Obtaining quotes',
-                  'Preventative maintenance',
-                  'Safety checks',
-                  'Pool and outdoor areas',
-                ],
-              },
-              {
-                num: '4',
-                title: 'Booking & Revenue Management',
-                intro: 'Motel managers are accountable to meet certain Key Performance Indicators (KPIs). Having a good understanding of how a motel drives profitability is important, but often an owner will handle the financial side. Their expectation of the on-site manager is someone who works hard, is friendly with guests, and builds a regular client base.',
-                items: [
-                  'Setting room rates',
-                  'Managing online travel agents (Booking sites)',
-                  'Monitoring occupancy',
-                  'Adjusting prices for demand',
-                  'Group bookings and allocations',
-                  'Minimising empty rooms',
-                ],
-                outro: 'This is where profit is made or lost. Two motels with identical occupancy can have completely different financial results depending on management decisions.',
-              },
-              {
-                num: '5',
-                title: 'Financial Administration',
-                intro: 'You are responsible for accuracy, not accounting complexity.',
-                items: [
-                  'Balancing the daily takings',
-                  'Checking payments match bookings',
-                  'Invoices and company accounts',
-                  'Following up on unpaid stays',
-                  'Monitoring expenses',
-                ],
-              },
-            ].map((block) => (
-              <div class="rounded-2xl border border-slate-200 bg-white p-7">
-                <div class="flex items-start gap-4">
-                  <div class="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-full bg-[#4A554E] text-white text-sm font-bold">
-                    {block.num}
-                  </div>
-                  <div class="flex-1">
-                    <h4 class="text-lg md:text-xl font-bold text-[#1E293B] tracking-tight">{block.title}</h4>
-                    <p class="mt-3 text-base text-slate-600 leading-relaxed">{block.intro}</p>
-                    <ul class="mt-4 grid gap-2 sm:grid-cols-2" role="list">
-                      {block.items.map((task) => (
-                        <li class="flex items-start gap-2.5 text-base text-slate-700 leading-relaxed">
-                          <svg class="mt-1 h-4 w-4 flex-shrink-0 text-emerald-600" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-                            <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd"/>
-                          </svg>
-                          {task}
-                        </li>
-                      ))}
-                    </ul>
-                    {block.outro && (
-                      <p class="mt-4 text-base text-slate-600 leading-relaxed italic">{block.outro}</p>
-                    )}
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-
-          <div class="mt-8 border-l-4 border-red-600 bg-red-50 p-6 rounded-r-lg">
-            <p class="text-sm font-semibold text-red-800 uppercase tracking-widest mb-2">Important</p>
-            <p class="text-slate-700 leading-relaxed m-0">Keeping a good record of the money in and out of the motel is critical to building trust and a good relationship with the motel owner.</p>
-          </div>
-        </div>
-
-        <!-- Skills Required -->
-        <div class="mt-16">
-          <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] tracking-tight text-balance">
-            Skills Required to Be a Motel Manager
-          </h3>
-          <p class="mt-4 text-base text-slate-500 leading-relaxed italic">
-            Ranked by importance &mdash; in honesty, items 1, 2, and 3 are equal.
-          </p>
-
-          <ol class="mt-8 space-y-4" role="list">
-            {[
-              { title: 'Problem Solving Under Pressure', desc: 'Things go wrong daily &mdash; guests, staff, bookings, maintenance.' },
-              { title: 'Organisation & Prioritisation', desc: 'You must decide what matters right now vs later.' },
-              { title: 'Communication', desc: 'With guests, cleaners, contractors, and owners.' },
-              { title: 'Basic Technical Confidence', desc: 'Booking systems, payments, and online platforms.' },
-              { title: 'Consistency & Reliability', desc: 'The job rewards routine more than talent.' },
-            ].map((skill, idx) => (
-              <li class="flex items-start gap-4 rounded-xl border border-slate-200 bg-white p-5">
-                <div class="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-full bg-[#F8FAFC] border border-slate-200 text-[#4A554E] text-sm font-bold">
-                  {idx + 1}
-                </div>
-                <div>
-                  <p class="text-base md:text-lg font-bold text-[#1E293B]">{skill.title}</p>
-                  <p class="mt-1 text-base text-slate-600 leading-relaxed" set:html={skill.desc}></p>
-                </div>
-              </li>
-            ))}
-          </ol>
-
-          <div class="mt-8 grid gap-6 sm:grid-cols-2">
-            <div class="rounded-2xl border border-slate-200 bg-white p-6">
-              <p class="text-sm font-semibold text-emerald-700 uppercase tracking-widest mb-3">You Do Not Need</p>
-              <ul class="space-y-2" role="list">
-                {['Advanced business education', 'Hospitality degree', 'Prior hotel experience'].map((item) => (
-                  <li class="flex items-start gap-2.5 text-base text-slate-700 leading-relaxed">
-                    <svg class="mt-1 h-4 w-4 flex-shrink-0 text-emerald-600" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-                      <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd"/>
-                    </svg>
-                    {item}
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <div class="rounded-2xl border border-[#4A554E]/30 bg-[#F8FAFC] p-6">
-              <p class="text-sm font-semibold text-[#4A554E] uppercase tracking-widest mb-3">You Do Need</p>
-              <p class="text-base text-slate-700 leading-relaxed">
-                A willingness to work hard, especially when you first start out. As you develop more experience and on-the-job capability, you will have access to roles that require less hands-on work, more people management, and you will start to see how better systems reduce your workload.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Working Hours & Lifestyle Reality -->
-        <div class="mt-16">
-          <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] tracking-tight text-balance">
-            Working Hours & Lifestyle Reality
-          </h3>
-          <p class="mt-5 text-lg text-slate-600 leading-relaxed">Typical pattern:</p>
-
-          <ul class="mt-6 space-y-4" role="list">
-            {[
-              'Morning departures',
-              'Midday cleaning coordination',
-              'Afternoon arrivals',
-              'Evening guest issues',
-              'Occasional late-night calls',
-            ].map((item) => (
-              <li class="flex items-start gap-3.5 text-base md:text-lg text-slate-700 leading-relaxed">
-                <svg class="mt-0.5 h-5 w-5 flex-shrink-0 text-emerald-600" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-                  <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd"/>
-                </svg>
-                {item}
-              </li>
-            ))}
-          </ul>
-
-          <p class="mt-6 text-lg text-slate-600 leading-relaxed">
-            It is not a shift job. You are responsible even when off duty.
-          </p>
-
-          <div class="mt-8 grid sm:grid-cols-2 gap-4">
-            <div class="border-l-4 border-emerald-600 bg-emerald-50 p-6 rounded-r-lg">
-              <p class="text-sm font-semibold text-emerald-800 uppercase tracking-widest mb-2">The Benefit</p>
-              <p class="text-slate-700 leading-relaxed m-0">Predictable income and autonomy.</p>
-            </div>
-            <div class="border-l-4 border-red-600 bg-red-50 p-6 rounded-r-lg">
-              <p class="text-sm font-semibold text-red-800 uppercase tracking-widest mb-2">The Trade-Off</p>
-              <p class="text-slate-700 leading-relaxed m-0">Mental presence is continuous.</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Common Beginner Mistakes -->
-        <div class="mt-16">
-          <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] tracking-tight text-balance">
-            Common Beginner Mistakes
-          </h3>
-
-          <div class="mt-8 space-y-5">
-            {[
-              { title: 'Not being organised', desc: 'Checking through guest arrivals, learning what to check for, and proactively communicating with guests if you are not sure about something will help you save time.' },
-              { title: 'People Management', desc: 'When you first take over as a motel manager, you are the senior leader on-site, and developing your team is as important as your own checklist.' },
-              { title: 'Cutting Rates', desc: 'New managers often reduce rates to fill rooms. The expression &ldquo;Bums in Beds&rdquo; is a classic and terrible saying for profitability. When you reduce your rates, you don&apos;t necessarily attract additional guests &mdash; you just reduce what the guests who do book end up paying.' },
-              { title: 'Room Inspections', desc: 'You are accountable for the housekeeping standards. As cleaners complete rooms, you inspect them. Communicate directly with the staff member who cleaned the room if it is not to standard, and ask them to go back to fix the issue.' },
-            ].map((m) => (
-              <div class="rounded-xl border border-slate-200 bg-white p-5">
-                <p class="text-base md:text-lg font-bold text-[#1E293B]">{m.title}</p>
-                <p class="mt-2 text-base text-slate-600 leading-relaxed" set:html={m.desc}></p>
-              </div>
-            ))}
-          </div>
-
-          <div class="mt-6 border-l-4 border-[#4A554E] bg-[#F8FAFC] p-6 rounded-r-lg">
-            <p class="text-sm font-semibold text-[#4A554E] uppercase tracking-widest mb-2">Tip</p>
-            <p class="text-slate-700 leading-relaxed m-0">When you first start, don&apos;t be too critical of the housekeeping staff &mdash; work with them to develop, help fix up some room issues, but still flag them to go back to rooms that are not to standard. Be calm, don&apos;t communicate negatively in front of the team &mdash; be direct with each staff member privately. When you address the whole team, make it about &ldquo;things to focus on&rdquo;, not &ldquo;you did this wrong, Cleaner A&rdquo;. Appreciate that when a new motel manager starts, the power dynamic in the motel is changing, and some staff may simply have built a strong relationship with the previous manager.</p>
-          </div>
-
-          <div class="mt-5 space-y-5">
-            {[
-              { title: 'Ignoring preventative maintenance and deep cleaning', desc: 'On a spreadsheet, write down all of the rooms and tasks for cleaning and maintenance. Schedule out a plan over an extended period; sometimes you will need to shuffle tasks to fit in important issues that arise. Completing these tasks on a schedule will streamline your work and increase the motel&apos;s standards.' },
-              { title: 'Avoiding difficult conversations with staff', desc: 'Over time, if you do not give direct &mdash; but always constructive &mdash; feedback, your staff will not work to a high standard.' },
-            ].map((m) => (
-              <div class="rounded-xl border border-slate-200 bg-white p-5">
-                <p class="text-base md:text-lg font-bold text-[#1E293B]">{m.title}</p>
-                <p class="mt-2 text-base text-slate-600 leading-relaxed" set:html={m.desc}></p>
-              </div>
-            ))}
-          </div>
-        </div>
-
-        <!-- Who This Job Suits / Avoids -->
-        <div class="mt-16">
-          <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] tracking-tight text-balance">
-            Is Motel Management Right for You?
-          </h3>
-
-          <div class="mt-8 grid gap-6 sm:grid-cols-2">
-            <div class="rounded-2xl border border-emerald-200 bg-emerald-50/60 p-6">
-              <p class="text-sm font-semibold text-emerald-800 uppercase tracking-widest mb-3">You&apos;ll Likely Enjoy It If You</p>
-              <ul class="space-y-3" role="list">
-                {['Like solving practical problems', 'Are calm under pressure', 'Want independence in your work'].map((item) => (
-                  <li class="flex items-start gap-2.5 text-base text-slate-700 leading-relaxed">
-                    <svg class="mt-1 h-4 w-4 flex-shrink-0 text-emerald-600" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-                      <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd"/>
-                    </svg>
-                    {item}
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <div class="rounded-2xl border border-red-200 bg-red-50/60 p-6">
-              <p class="text-sm font-semibold text-red-800 uppercase tracking-widest mb-3">It&apos;s Difficult If You</p>
-              <ul class="space-y-3" role="list">
-                {[
-                  'Need strict work hours or don&apos;t want to do overtime',
-                  'Dislike confrontation or customer service',
-                  'Avoid responsibility',
-                  'Prefer purely administrative work',
-                ].map((item) => (
-                  <li class="flex items-start gap-2.5 text-base text-slate-700 leading-relaxed">
-                    <svg class="mt-1 h-4 w-4 flex-shrink-0 text-red-600" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-                      <path fill-rule="evenodd" d="M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16Zm-2-9a1 1 0 1 0 0 2h4a1 1 0 1 0 0-2H8Z" clip-rule="evenodd"/>
-                    </svg>
-                    <span set:html={item}></span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <!-- Should You Learn Before Applying -->
-        <div class="mt-16">
-          <h3 class="text-2xl md:text-3xl font-bold text-[#1E293B] tracking-tight text-balance">
-            Should You Learn Before Applying?
-          </h3>
-          <p class="mt-5 text-lg text-slate-600 leading-relaxed">
-            Starting a role with zero understanding creates stress that can easily be avoided by completing one of our <a href="/motel-management-training-course/" class="text-[#4A554E] font-semibold underline underline-offset-4 decoration-[#4A554E]/40 hover:decoration-[#4A554E] transition-colors">motel management short courses</a>. These take about 7&ndash;21 days, are primarily done at your own pace, and you will learn using a real property management system that motels use in their day-to-day activities called <a href="https://www.guestpoint.com/" target="_blank" rel="noopener" class="text-[#4A554E] font-semibold underline underline-offset-4 decoration-[#4A554E]/40 hover:decoration-[#4A554E] transition-colors">GuestPoint PMS</a>. This system is very popular in Australia.
-          </p>
-          <p class="mt-4 text-lg text-slate-600 leading-relaxed">
-            If you are not ready to complete a course, start with our <a href="/motel-management-book/" class="text-[#4A554E] font-semibold underline underline-offset-4 decoration-[#4A554E]/40 hover:decoration-[#4A554E] transition-colors">motel guide</a>. It is a comprehensive, practical book on running a motel &mdash; around 200 pages, packed with front desk checklists and day-to-day templates that will save you a huge amount of pain when you first start out.
-          </p>
-
-          <div class="mt-6 border-l-4 border-blue-600 bg-blue-50 p-6 rounded-r-lg">
-            <p class="text-sm font-semibold text-blue-800 uppercase tracking-widest mb-2">A Note From Motel Coach</p>
-            <p class="text-slate-700 leading-relaxed m-0">We are not all about sales and profit at Motel Coach. If you are interested in learning Motel Management, <a href="/contact/" class="text-[#4A554E] font-semibold underline underline-offset-4 decoration-[#4A554E]/40 hover:decoration-[#4A554E] transition-colors">reach out</a> &mdash; we can just talk through your ideas. Sometimes a quick phone call can be a big help.</p>
-          </div>
-        </div>
-      </section>
-
-    </div>
-  </div>
-
-  <!-- FAQ -->
-  <section class="bg-[#F8FAFC] border-t border-slate-200 py-24">
-    <div class="max-w-4xl mx-auto px-6">
-      <h2 class="text-3xl md:text-4xl font-bold text-[#1E293B] tracking-tight text-balance">
-        Motel Management FAQ
-      </h2>
-      <p class="mt-4 text-lg text-slate-500 leading-relaxed">
-        Practical answers to the questions owners actually ask.
-      </p>
-
-      <div class="mt-10 space-y-3">
-        {[
-          { q: 'How much does it cost to run a motel?', a: 'It depends on room count, staffing model, and utilities, but the biggest controllables are wages, commissions, and maintenance debt. A system reduces variation so costs stop creeping upward silently.' },
-          { q: 'What is the best motel management software?', a: 'The best PMS is the one your team uses correctly. Focus on clean data, consistent workflows, and reporting discipline before switching platforms.' },
-          { q: 'How do I run a motel without being on the front desk every day?', a: 'Document standards, train to checklists, and build a weekly management rhythm. Autonomy is earned by systems—never by hope.' },
-          { q: 'How do I find a reliable motel manager?', a: 'Hire for discipline and consistency, then support them with a playbook. A strong manager will still fail in a weak system.' },
-          { q: 'How do I reduce Booking.com dependency?', a: 'Fix parity, strengthen direct conversion, and run OTAs as billboards. The goal is channel mix control, not channel elimination.' },
-          { q: 'What are the core motel management systems I need first?', a: 'Housekeeping standards, cash and rate integrity, distribution checks, maintenance triage, and review velocity. Start with the engine room.' },
-          { q: 'How do I train front desk staff quickly?', a: 'Use scripts, checklists, and real scenarios. Reduce variation in guest handling and daily admin so errors stop recurring.' },
-          { q: 'How often should I change room rates?', a: 'Weekly is a minimum. In high-demand markets you can review more frequently, but rules matter more than frequency.' },
-          { q: 'How do I improve motel reviews?', a: 'Set standards, reduce room defects, and implement a simple review request workflow. Reviews are a system output.' },
-          { q: 'How do I run a small motel business profitably?', a: 'Protect margin first: wage discipline, parity control, defect reduction, and direct conversion. Small motels win by consistency, not complexity.' },
-          { q: 'Do you need experience to be a motel manager?', a: 'Not always. Many motel owners value attitude, reliability, and willingness to learn over formal management experience.' },
-          { q: 'Is motel management suitable for beginners?', a: 'Yes, in many cases it is. Many motel managers start with little or no direct motel experience. Owners often look for people who are reliable, organised, good with guests, and willing to learn on the job. Smaller motels in regional areas are often the most beginner-friendly, as they provide hands-on experience across all parts of the business.' },
-          { q: 'Is accommodation included in a motel manager role?', a: 'Most motel manager roles include on-site accommodation, particularly in regional locations. This varies by property and should always be confirmed before accepting a role.' },
-          { q: 'What skills should I focus on before becoming a motel manager?', a: 'Depending on your current background and previous work experience, we would suggest looking at learning the computer system, reading our book The Essential Guide to Motel Management, and considering a short role on reception in a local property — which will give you a good starting foundation.' },
-        ].map((item) => (
-          <details class="group rounded-xl border border-slate-200 bg-white shadow-sm hover:shadow-md transition-shadow">
-            <summary class="flex cursor-pointer items-center justify-between gap-4 p-5 text-left list-none [&::-webkit-details-marker]:hidden min-h-[56px]">
-              <span class="text-base md:text-lg font-semibold text-[#1E293B]">
-                {item.q}
-              </span>
-              <span class="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-full border border-slate-200 text-slate-500 text-xl font-light transition-transform group-open:rotate-45 select-none">
-                +
-              </span>
-            </summary>
-            <div class="px-5 pb-5">
-              <p class="text-base text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
-                {item.a}
-              </p>
-            </div>
-          </details>
         ))}
       </div>
     </div>
   </section>
 
-  <!-- Sticky Footer CTA -->
-  <div id="sticky-footer-cta" class="fixed inset-x-0 bottom-0 z-40 hidden">
-    <div class="bg-white/95 backdrop-blur-sm border-t border-slate-200 shadow-lg">
-      <div class="max-w-6xl mx-auto px-6 py-3.5 flex flex-col sm:flex-row items-center justify-between gap-3">
-        <p class="text-sm text-slate-600">
-          <span class="font-bold text-[#1E293B]">Stop handling the daily management headache</span> — get field proven support in management, recruitment, training and marketing.
+  <div class="w-full bg-white">
+    <PartnerGrid />
+  </div>
+
+  <div class="bg-[#F9F9F8]">
+    <div class="max-w-3xl mx-auto px-6 divide-y divide-stone-200">
+
+      <section id="training" class="scroll-mt-24 py-20">
+        <h2 class="text-3xl md:text-4xl font-semibold text-stone-900 tracking-tight">Training for your motel staff</h2>
+        <p class="mt-5 text-lg text-stone-600 leading-relaxed">
+          Upskill your staff to optimise your motel's profitability. Online and in-person training covers staffing, front desk, housekeeping, maintenance, and revenue management.
         </p>
-        <div class="flex w-full sm:w-auto gap-3">
-          <a href="/contact/" class="flex-1 sm:flex-none inline-flex items-center justify-center min-h-[44px] rounded-lg bg-[#4A554E] px-5 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-[#3d4640] transition">
-            Contact Us Today
-          </a>
-        </div>
-      </div>
+        <a href="/motel-management-training-course/" class="mt-8 inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-lg bg-[#4A554E] text-white text-base font-semibold shadow-sm hover:bg-[#3d4640] transition-colors">
+          View the training course
+        </a>
+      </section>
+
+      <section id="systems" class="scroll-mt-24 py-20">
+        <h2 class="text-3xl md:text-4xl font-semibold text-stone-900 tracking-tight">Motel Operations Support</h2>
+        <p class="mt-5 text-lg text-stone-600 leading-relaxed">
+          Weekly meeting, guidance and training for your on-site team. We install the daily systems so the motel keeps performing when you are not on the desk.
+        </p>
+        <ul class="mt-8 space-y-3" role="list">
+          {[
+            'Daily arrival systems and payment balancing',
+            'Check-in and housekeeping standards',
+            'Room rates and review follow-up',
+            'Workplace health and safety routines',
+          ].map((item) => (
+            <li class="flex items-start gap-3 text-base text-stone-700 leading-relaxed">
+              <svg class="mt-1 h-4 w-4 flex-shrink-0 text-[#4A554E]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              {item}
+            </li>
+          ))}
+        </ul>
+        <a href="/contact/" class="mt-8 inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-lg bg-[#4A554E] text-white text-base font-semibold shadow-sm hover:bg-[#3d4640] transition-colors">
+          Talk about operations support
+        </a>
+      </section>
+
+      <section id="recruitment" class="scroll-mt-24 py-20">
+        <h2 class="text-3xl md:text-4xl font-semibold text-stone-900 tracking-tight">Motel Manager Recruitment</h2>
+        <p class="mt-5 text-lg text-stone-600 leading-relaxed">
+          Secure strong motel managers for your property. We help you source, screen, and prepare managers who can actually run the motel.
+        </p>
+        <ul class="mt-8 space-y-3" role="list">
+          {[
+            'Job posting and shortlist',
+            'References, RSA, and police check',
+            'Capability testing before you hire',
+            'Training so a strong candidate is job-ready',
+          ].map((item) => (
+            <li class="flex items-start gap-3 text-base text-stone-700 leading-relaxed">
+              <svg class="mt-1 h-4 w-4 flex-shrink-0 text-[#4A554E]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              {item}
+            </li>
+          ))}
+        </ul>
+        <a href="/motel-manager-recruitment/" class="mt-8 inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-lg bg-[#4A554E] text-white text-base font-semibold shadow-sm hover:bg-[#3d4640] transition-colors">
+          Motel manager recruitment
+        </a>
+      </section>
+
+      <section id="jobs" class="scroll-mt-24 py-20">
+        <h2 class="text-3xl md:text-4xl font-semibold text-stone-900 tracking-tight">Motel Manager Jobs</h2>
+        <p class="mt-5 text-lg text-stone-600 leading-relaxed">
+          Get connected with motel owners. We introduce managers and couples to owners who need someone who can run the property.
+        </p>
+        <a href="/blog/motel-manager-jobs/" class="mt-8 inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-lg bg-[#4A554E] text-white text-base font-semibold shadow-sm hover:bg-[#3d4640] transition-colors">
+          View motel manager jobs
+        </a>
+      </section>
+
     </div>
   </div>
 
-  <script>
-    (function () {
-      const bar = document.getElementById('sticky-footer-cta');
-      const hero = document.getElementById('hero');
-      if (!bar || !hero) return;
-      const io = new IntersectionObserver(
-        (entries) => {
-          if (entries[0].isIntersecting) bar.classList.add('hidden');
-          else bar.classList.remove('hidden');
-        },
-        { root: null, threshold: 0 }
-      );
-      io.observe(hero);
-    })();
-  </script>
-
+  <script src="https://elfsightcdn.com/platform.js" async></script>
 </BaseLayout>

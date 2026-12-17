@@ -52,30 +52,36 @@ const faqs = [
   .scroll-container::after { right: 0; background: linear-gradient(to left, #fff, transparent); }
 </style>
 
-<BaseLayout title={entry.data.seoTitle ?? entry.data.title} description={entry.data.seoDescription ?? entry.data.description} hideFooterCta>
+<BaseLayout title="Australian Motel Management Consultancy" description={entry.data.seoDescription ?? entry.data.description} hideFooterCta>
   <section class="w-full bg-[#F9F9F8] pt-24 pb-16 md:pt-32 md:pb-20 border-b border-stone-200">
     <div class="max-w-6xl mx-auto px-6 w-full">
       
       <div class="max-w-6xl">
-        <h1 class="text-6xl md:text-6xl lg:text-6xl font-semibold text-stone-900 leading-[1.05] tracking-tight text-balance mb-8">
-          Motel Consultancy Service<br />
-          <span class="text-stone-400">Strategic Motel Guidance</span>
+        <h1 class="text-5xl md:text-6xl font-semibold text-stone-900 leading-[1.05] tracking-tight text-balance mb-6">
+          Motel Consultancy Services
         </h1>
-          <!-- Value props -->
-        <ul class="space-y-4 mb-10 max-w-xl">
-          <li class="flex items-start gap-3">
-            <svg class="mt-1 h-5 w-5 text-[#4A554E] flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
-            <span class="text-lg text-stone-700"><a href="#buyers-audit" class="text-stone-900 font-bold">We Audit your Motel</a> &ndash; Find the revenue leaks and fix them.</span>
-          </li>
-          <li class="flex items-start gap-3">
-            <svg class="mt-1 h-5 w-5 text-[#4A554E] flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
-            <span class="text-lg text-stone-700"><a href="#implementation" class="text-stone-900 font-bold">We Implement the Fix</a> &ndash; SOPs, staff training, marketing setup.</span>
-          </li>
-          <li class="flex items-start gap-3">
-            <svg class="mt-1 h-5 w-5 text-[#4A554E] flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
-            <span class="text-lg text-stone-700"><a href="#fractional-coo" class="text-stone-900 font-bold">We Manage your Property</a> &ndash; Ongoing oversight so you can step back.</span>
-          </li>
-        </ul>
+        <div class="mb-8">
+          <div class="elfsight-app-fa3918c4-4da8-42cc-b0d4-d65da9693b10" data-elfsight-app-lazy></div>
+        </div>
+
+        <div class="grid gap-4 sm:grid-cols-2 mb-10">
+          <a href="#buyers-audit" class="group block bg-white border border-stone-200 p-6 rounded-2xl shadow-sm hover:shadow-md hover:border-[#4A554E] transition-all">
+            <p class="text-lg font-semibold text-stone-900 tracking-tight group-hover:text-[#4A554E]">Support Buying a Motel</p>
+            <p class="mt-2 text-sm text-stone-500 leading-relaxed">We review a motel pre-purchase and provide an audit.</p>
+          </a>
+          <a href="#operational-audit" class="group block bg-white border border-stone-200 p-6 rounded-2xl shadow-sm hover:shadow-md hover:border-[#4A554E] transition-all">
+            <p class="text-lg font-semibold text-stone-900 tracking-tight group-hover:text-[#4A554E]">Motel Operational Audit</p>
+            <p class="mt-2 text-sm text-stone-500 leading-relaxed">We review your existing operation, rates, staffing, cleanliness, maintenance, OTAs, marketing and financials and provide a report.</p>
+          </a>
+          <a href="#implementation" class="group block bg-white border border-stone-200 p-6 rounded-2xl shadow-sm hover:shadow-md hover:border-[#4A554E] transition-all">
+            <p class="text-lg font-semibold text-stone-900 tracking-tight group-hover:text-[#4A554E]">Motel Improvement</p>
+            <p class="mt-2 text-sm text-stone-500 leading-relaxed">Following our audit we fix and improve your operation to maximise your profitability.</p>
+          </a>
+          <a href="#fractional-coo" class="group block bg-white border border-stone-200 p-6 rounded-2xl shadow-sm hover:shadow-md hover:border-[#4A554E] transition-all">
+            <p class="text-lg font-semibold text-stone-900 tracking-tight group-hover:text-[#4A554E]">Fractional COO</p>
+            <p class="mt-2 text-sm text-stone-500 leading-relaxed">We oversee your on-site team with weekly meetings, guidance and support. You can take a step back without losing sight of the financials.</p>
+          </a>
+        </div>
 
         <div class="mt-8 pt-8 border-t border-stone-200 flex flex-col sm:flex-row gap-3">
           <a href="tel:+61485510486" class="inline-flex items-center gap-2 px-7 py-3.5 bg-[#4A554E] text-white text-base font-medium rounded-lg hover:bg-[#3d4640] transition-colors shadow-sm">
@@ -107,9 +113,9 @@ const faqs = [
       <!-- Buyers Audit -->
       <div id="buyers-audit" class="scroll-mt-24">
         <p class="text-xs font-bold uppercase tracking-widest text-[#4A554E] mb-3">Pre-Purchase</p>
-        <h2 class="text-2xl md:text-3xl font-semibold text-stone-900 tracking-tight mb-4">Buyers Audit</h2>
+        <h2 class="text-2xl md:text-3xl font-semibold text-stone-900 tracking-tight mb-4">Support Buying a Motel</h2>
         <p class="text-stone-600 leading-relaxed mb-4">
-          You are about to invest your money. Before you sign, we audit the property, the financials, the property management system, staff, property and local market. 
+          We review a motel pre-purchase and provide an audit. Before you sign, we look at the property, the financials, the property management system, staff, and the local market.
         </p>
         <ul class="space-y-2 text-stone-600 text-sm mb-6">
           <li class="flex items-start gap-2">
@@ -125,18 +131,22 @@ const faqs = [
             Get a clear-eyed view of risk before settlement.
           </li>
         </ul>
-        <p class="text-sm text-stone-500">Starting from <strong class="text-stone-900">$2,950 + GST</strong></p>
-        <a href="/motel-buyers-audit/" class="inline-flex items-center gap-1.5 text-sm font-medium text-[#4A554E] mt-3 hover:underline">
-          Learn more about Buyers Audits &rarr;
-        </a>
+        <div class="flex flex-col items-start gap-4">
+          <a href="/motel-buyers-audit/" class="inline-flex items-center gap-1.5 text-sm font-medium text-[#4A554E] hover:underline">
+            Learn more about Buyers Audits &rarr;
+          </a>
+          <a href="#book-a-call" class="inline-flex items-center justify-center px-6 py-3 bg-[#4A554E] text-white text-sm font-medium rounded-lg hover:bg-[#3d4640] transition-colors">
+            Book a 30-minute Phone Call
+          </a>
+        </div>
       </div>
 
       <!-- Operational Audit -->
       <div id="operational-audit" class="scroll-mt-24 pt-12 border-t border-stone-200">
         <p class="text-xs font-bold uppercase tracking-widest text-[#4A554E] mb-3">Post-Purchase</p>
-        <h2 class="text-2xl md:text-3xl font-semibold text-stone-900 tracking-tight mb-4">Operational Audit</h2>
+        <h2 class="text-2xl md:text-3xl font-semibold text-stone-900 tracking-tight mb-4">Motel Operational Audit</h2>
         <p class="text-stone-600 leading-relaxed mb-4">
-          You own the motel. The performance is not there. We audit the property and identify issues and opportunities.
+          We review your existing operation, rates, staffing, cleanliness, maintenance, OTAs, marketing and financials and provide a report.
         </p>
         <ul class="space-y-2 text-stone-600 text-sm mb-6">
           <li class="flex items-start gap-2">
@@ -156,17 +166,22 @@ const faqs = [
             Prioritised action plan with expected ROI.
           </li>
         </ul>
-         <p class="text-sm text-stone-500">Starting from <strong class="text-stone-900">$2,950 + GST</strong></p>
-        <a href="/operational-performance-audit/" class="inline-flex items-center gap-1.5 text-sm font-medium text-[#4A554E] mt-3 hover:underline">
-          Learn more about the Operational Performance Audit &rarr; </a>
+        <div class="flex flex-col items-start gap-4">
+          <a href="/operational-performance-audit/" class="inline-flex items-center gap-1.5 text-sm font-medium text-[#4A554E] hover:underline">
+            Learn more about the Operational Performance Audit &rarr;
+          </a>
+          <a href="#book-a-call" class="inline-flex items-center justify-center px-6 py-3 bg-[#4A554E] text-white text-sm font-medium rounded-lg hover:bg-[#3d4640] transition-colors">
+            Book a 30-minute Phone Call
+          </a>
+        </div>
       </div>
 
       <!-- Implementation -->
       <div id="implementation" class="scroll-mt-24 pt-12 border-t border-stone-200">
         <p class="text-xs font-bold uppercase tracking-widest text-[#4A554E] mb-3">Hands-On</p>
-        <h2 class="text-2xl md:text-3xl font-semibold text-stone-900 tracking-tight mb-4">Implementation</h2>
+        <h2 class="text-2xl md:text-3xl font-semibold text-stone-900 tracking-tight mb-4">Motel Improvement</h2>
         <p class="text-stone-600 leading-relaxed mb-4">
-          The audit identifies what is broken. Implementation is where we fix it. SOPs installed, staff trained, <a href="/motel-marketing/"><u>marketing</u></a> channels configured.
+          Following our audit we fix and improve your operation to maximise your profitability. SOPs installed, staff trained, <a href="/motel-marketing/"><u>marketing</u></a> channels configured.
         </p>
         <ul class="space-y-2 text-stone-600 text-sm mb-6">
           <li class="flex items-start gap-2">
@@ -186,7 +201,9 @@ const faqs = [
             PMS configuration and reporting setup.
           </li>
         </ul>
-        <p class="text-sm text-stone-500">Starting from <strong class="text-stone-900">$7,500+ GST</strong> (project-based)</p>
+        <a href="#book-a-call" class="inline-flex items-center justify-center px-6 py-3 bg-[#4A554E] text-white text-sm font-medium rounded-lg hover:bg-[#3d4640] transition-colors">
+          Book a 30-minute Phone Call
+        </a>
       </div>
 
       <!-- Fractional COO -->
@@ -194,9 +211,7 @@ const faqs = [
         <p class="text-xs font-bold uppercase tracking-widest text-[#4A554E] mb-3">Ongoing</p>
         <h2 class="text-2xl md:text-3xl font-semibold text-stone-900 tracking-tight mb-4">Fractional COO</h2>
         <p class="text-stone-600 leading-relaxed mb-4">
-          You want to step back. We sit above your <a href="/motel-management/"><u>motel managers</u></a> and run the operation on your behalf. You get a monthly report and a phone call for major decisions. We do not believe in charging massive, flat fees regardless of how your business is doing. Our pricing is completely performance-based.
-
-This means our success is tied directly to your financial growth. We only win when your profits go up. This unique structure ensures that we are 100% committed to running your property optimally and making your business as successful as possible.
+          We oversee your on-site team with weekly meetings, guidance and support. You can take a step back without losing sight of the financials. We sit above your <a href="/motel-management/"><u>motel managers</u></a> and run the operation on your behalf.
         </p>
         <ul class="space-y-2 text-stone-600 text-sm mb-6">
           <li class="flex items-start gap-2">
@@ -216,7 +231,9 @@ This means our success is tied directly to your financial growth. We only win wh
             Owner receives a health report once a month. Nothing else required.
           </li>
         </ul>
-        <p class="text-sm text-stone-500"><strong class="text-stone-900">Monthly retainer</strong> (custom quote) &mdash; institutional-grade management at a fraction of a full-time GM.</p>
+        <a href="#book-a-call" class="inline-flex items-center justify-center px-6 py-3 bg-[#4A554E] text-white text-sm font-medium rounded-lg hover:bg-[#3d4640] transition-colors">
+          Book a 30-minute Phone Call
+        </a>
       </div>
 
       <!-- Book a Call -->
@@ -287,18 +304,20 @@ This means our success is tied directly to your financial growth. We only win wh
     </div>
   </section>
 
-  <!-- Strategy Session CTA -->
+  <!-- Phone call CTA -->
   <section class="bg-[#4A554E] py-14 border-t border-white/10">
     <div class="max-w-4xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
       <div>
-        <p class="text-xs font-semibold uppercase tracking-widest text-stone-300 mb-1">Limited Availability</p>
-        <h2 class="text-2xl md:text-3xl font-semibold text-white tracking-tight">Schedule a 2-Hour Strategy Session</h2>
-        <p class="text-stone-300 text-sm mt-1">Normally $259 — <strong class="text-white">only $135.</strong> A focused session on your motel's biggest profit levers before committing to a full engagement.</p>
+        <p class="text-xs font-semibold uppercase tracking-widest text-stone-300 mb-1">Talk it through</p>
+        <h2 class="text-2xl md:text-3xl font-semibold text-white tracking-tight">Schedule a 30-minute Phone Call</h2>
+        <p class="text-stone-300 text-sm mt-1">Tell us about the motel. We will call you back. No sales deck.</p>
       </div>
-      <a href="https://book.stripe.com/4gM00jg79aXP1ej9xx6Zy0g" class="flex-shrink-0 inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-white text-[#4A554E] text-sm font-bold rounded-lg hover:bg-stone-100 transition-colors shadow-sm whitespace-nowrap">
-        Book Now — $135
+      <a href="#book-a-call" class="flex-shrink-0 inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-white text-[#4A554E] text-sm font-bold rounded-lg hover:bg-stone-100 transition-colors shadow-sm whitespace-nowrap">
+        Schedule a 30-minute Phone Call
       </a>
     </div>
   </section>
+
+  <script src="https://elfsightcdn.com/platform.js" async></script>
 
 </BaseLayout>
