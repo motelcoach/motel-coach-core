@@ -370,6 +370,7 @@ const finalCanonical = resolvedCanonical.toString().replace('www.', '');
     <!-- Single merged script: mobile menu + enquiry forms -->
     <script>
       import { WEB3FORMS_ACCESS_KEY } from '../lib/web3forms-key';
+      import { MAKE_WEBHOOK_URL } from '../lib/make-webhook';
 
       // --- Mobile menu ---
       (function () {
@@ -397,7 +398,7 @@ const finalCanonical = resolvedCanonical.toString().replace('www.', '');
         });
       })();
 
-      // --- Enquiry forms (Web3Forms) ---
+      // --- Enquiry forms (Make sheet, with Web3Forms until the webhook is set) ---
       (function () {
         var subjects = {
           'general-contact': 'Motel Coach contact enquiry',
@@ -411,6 +412,22 @@ const finalCanonical = resolvedCanonical.toString().replace('www.', '');
           'keyword-scan': 'Motel Coach keyword scan',
           'motel-manager-jobs': 'Motel Coach manager application'
         };
+        var sheetKeys = {
+          form_type: true,
+          source_page: true,
+          subject: true,
+          name: true,
+          email: true,
+          phone: true,
+          mobile: true,
+          'motel-name': true,
+          motel_name: true,
+          website: true,
+          message: true,
+          concern: true,
+          frustration: true,
+          motel_connect: true
+        };
 
         document.addEventListener('submit', function (e) {
           var form = e.target && e.target.closest ? e.target.closest('.enquiry-form') : null;
@@ -419,6 +436,12 @@ const finalCanonical = resolvedCanonical.toString().replace('www.', '');
 
           var honeypot = form.querySelector('input[name="last_name_verification"]');
           if (honeypot && honeypot.value) return;
+
+          var connect = form.querySelector('input[name="motel_connect"]');
+          if (connect && connect.required && !connect.checked) {
+            connect.reportValidity();
+            return;
+          }
 
           var submitBtn = form.querySelector('button[type="submit"]');
           var originalLabel = submitBtn ? submitBtn.textContent.trim() : 'Submit';
@@ -431,7 +454,7 @@ const finalCanonical = resolvedCanonical.toString().replace('www.', '');
             }
           }
 
-          if (!WEB3FORMS_ACCESS_KEY) {
+          if (!MAKE_WEBHOOK_URL && !WEB3FORMS_ACCESS_KEY) {
             alert('This form is not set up yet. Please email contact@motelcoach.com.au.');
             return;
           }
@@ -441,19 +464,73 @@ const finalCanonical = resolvedCanonical.toString().replace('www.', '');
             if (value && !/^https?:\/\//i.test(value)) input.value = 'https://' + value;
           });
 
-          var payload = {
-            access_key: WEB3FORMS_ACCESS_KEY,
-            from_name: 'Motel Coach website'
-          };
+          var raw = {};
           new FormData(form).forEach(function (value, key) {
             if (key === 'last_name_verification' || typeof value !== 'string') return;
             var trimmed = value.trim();
-            if (trimmed) payload[key] = trimmed;
+            if (trimmed) raw[key] = trimmed;
           });
-          if (!payload.subject && payload.form_type && subjects[payload.form_type]) {
-            payload.subject = subjects[payload.form_type];
+
+          var extras = [];
+          Object.keys(raw).forEach(function (key) {
+            if (!sheetKeys[key]) extras.push(key + ': ' + raw[key]);
+          });
+
+          var row = {
+            submitted_at: new Date().toISOString(),
+            form_type: raw.form_type || '',
+            subject: raw.subject || subjects[raw.form_type] || 'Motel Coach enquiry',
+            source_page: raw.source_page || window.location.pathname,
+            name: raw.name || '',
+            email: raw.email || '',
+            phone: raw.phone || raw.mobile || '',
+            motel_name: raw['motel-name'] || raw.motel_name || '',
+            website: raw.website || '',
+            message: [raw.message, raw.concern, raw.frustration].filter(Boolean).join('\n'),
+            motel_connect: raw.motel_connect || '',
+            details: extras.join('\n')
+          };
+
+          var sends = [];
+
+          if (MAKE_WEBHOOK_URL) {
+            sends.push(fetch(MAKE_WEBHOOK_URL, {
+              method: 'POST',
+              headers: {
+                'Content-Type': 'application/json',
+                Accept: 'application/json'
+              },
+              body: JSON.stringify(row)
+            }).then(function (response) {
+              if (!response.ok) throw new Error('Sheet send failed');
+            }));
           }
-          if (!payload.source_page) payload.source_page = window.location.pathname;
+
+          if (WEB3FORMS_ACCESS_KEY) {
+            var emailPayload = {
+              access_key: WEB3FORMS_ACCESS_KEY,
+              from_name: 'Motel Coach website',
+              subject: row.subject,
+              source_page: row.source_page
+            };
+            Object.keys(raw).forEach(function (key) {
+              emailPayload[key] = raw[key];
+            });
+            sends.push(fetch('https://api.web3forms.com/submit', {
+              method: 'POST',
+              headers: {
+                'Content-Type': 'application/json',
+                Accept: 'application/json'
+              },
+              body: JSON.stringify(emailPayload)
+            }).then(function (response) {
+              return response.json().then(function (result) {
+                if (!response.ok || !result || !result.success) {
+                  throw new Error((result && result.message) || 'Send failed');
+                }
+              });
+            }));
+          }
 
           form.setAttribute('data-sending', 'true');
           if (submitBtn) {
@@ -461,26 +538,11 @@ const finalCanonical = resolvedCanonical.toString().replace('www.', '');
             submitBtn.textContent = 'Sending\u2026';
           }
 
-          fetch('https://api.web3forms.com/submit', {
-            method: 'POST',
-            headers: {
-              'Content-Type': 'application/json',
-              Accept: 'application/json'
-            },
-            body: JSON.stringify(payload)
-          })
-            .then(function (response) {
-              return response.json().then(function (result) {
-                if (!response.ok || !result || !result.success) {
-                  throw new Error((result && result.message) || 'Send failed');
-                }
-                return result;
-              });
-            })
+          Promise.all(sends)
             .then(function () {
               window.dataLayer = window.dataLayer || [];
-              dataLayer.push({ event: 'form_submission', form_type: payload.form_type || 'enquiry' });
-              if (payload.offer_tier === 'paid') {
+              dataLayer.push({ event: 'form_submission', form_type: row.form_type || 'enquiry' });
+              if (raw.offer_tier === 'paid') {
                 dataLayer.push({
                   event: 'form_submission',
                   form_type: 'paid-audit',

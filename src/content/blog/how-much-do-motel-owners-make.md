@@ -9,7 +9,22 @@ seoTitle: How Much Do Motel Owners Actually Make? (Earnings, Salaries, and Real 
 updatedDate: 2026-07-30
 ---
 
-
+<div class="not-prose my-10 overflow-hidden rounded-2xl border border-stone-200 bg-[#F9F9F8] shadow-sm">
+  <div class="flex flex-col sm:flex-row">
+    <div class="sm:w-44 shrink-0 bg-white border-b sm:border-b-0 sm:border-r border-stone-200 p-4 flex items-center justify-center">
+      <img src="/images/buying-a-motel-business-australia.jpg" alt="Cover of Buying a Motel Business in Australia, a practical guide by Motel Coach" width="280" height="360" class="w-32 sm:w-full h-auto rounded-md shadow-md" />
+    </div>
+    <div class="flex-1 p-6 md:p-8">
+      <p class="text-xs font-semibold uppercase tracking-widest text-[#4A554E] mb-2">Before you buy</p>
+      <p class="text-2xl md:text-3xl font-semibold text-stone-900 tracking-tight leading-tight">Buying a Motel Business in Australia</p>
+      <p class="mt-2 text-lg text-[#C2410C] font-medium">A Practical Guide by Motel Coach</p>
+      <p class="mt-3 text-stone-600 leading-relaxed">The yields above are the starting point. The guide covers leasehold vs freehold, finance, and the due diligence most buyers skip.</p>
+      <div class="mt-6">
+        <a href="https://buy.stripe.com/14A28r7AD3vn0af3996Zy0o" class="inline-flex items-center justify-center px-6 py-3.5 bg-[#4A554E] text-white text-sm font-semibold rounded-lg hover:bg-[#3d4640] transition-colors shadow-sm no-underline">Get the Guide</a>
+      </div>
+    </div>
+  </div>
+</div>
 
 ### **The "Hidden Income" Perk (And Its Hidden Cost)**
 
