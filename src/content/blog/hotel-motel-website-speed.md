@@ -25,6 +25,53 @@ Page speed influences:
 
 Improving website speed is one of the highest-return technical upgrades in [motel management](/motel-management/).
 
+<div class="not-prose my-10 rounded-2xl border border-stone-200 bg-[#F9F9F8] p-5 sm:p-6">
+  <p class="text-xs font-semibold uppercase tracking-widest text-[#4A554E] mb-2">Website portfolio</p>
+  <p class="text-xl font-semibold text-stone-900 tracking-tight">Recent website builds</p>
+  <p class="mt-1 text-sm text-stone-500">Motel sites built to load quickly on a phone.</p>
+  <div class="mt-5 grid gap-4 sm:grid-cols-2">
+    <a href="https://motelcaloundra.com.au/" target="_blank" rel="noopener noreferrer" class="group block bg-white rounded-xl border border-stone-200 overflow-hidden hover:border-stone-300 transition-colors no-underline">
+      <div class="aspect-[16/10] overflow-hidden bg-stone-100">
+        <img src="/images/builds/motel-caloundra.webp" alt="Motel Caloundra website" width="1200" height="750" class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-[1.02]" loading="lazy" decoding="async" />
+      </div>
+      <div class="px-4 py-3">
+        <p class="text-sm font-semibold text-stone-900">Motel Caloundra</p>
+        <p class="text-xs text-stone-500 mt-0.5">motelcaloundra.com.au</p>
+      </div>
+    </a>
+    <a href="https://southportshoresmotel.com.au/" target="_blank" rel="noopener noreferrer" class="group block bg-white rounded-xl border border-stone-200 overflow-hidden hover:border-stone-300 transition-colors no-underline">
+      <div class="aspect-[16/10] overflow-hidden bg-stone-100">
+        <img src="/images/builds/southport-shores.webp" alt="Southport Shores Motel website" width="1200" height="750" class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-[1.02]" loading="lazy" decoding="async" />
+      </div>
+      <div class="px-4 py-3">
+        <p class="text-sm font-semibold text-stone-900">Southport Shores Motel</p>
+        <p class="text-xs text-stone-500 mt-0.5">southportshoresmotel.com.au</p>
+      </div>
+    </a>
+    <a href="https://centrepointmotel.com/" target="_blank" rel="noopener noreferrer" class="group block bg-white rounded-xl border border-stone-200 overflow-hidden hover:border-stone-300 transition-colors no-underline">
+      <div class="aspect-[16/10] overflow-hidden bg-stone-100">
+        <img src="/images/builds/centrepoint.webp" alt="Centrepoint Motel website" width="1200" height="750" class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-[1.02]" loading="lazy" decoding="async" />
+      </div>
+      <div class="px-4 py-3">
+        <p class="text-sm font-semibold text-stone-900">Centrepoint Motel</p>
+        <p class="text-xs text-stone-500 mt-0.5">centrepointmotel.com</p>
+      </div>
+    </a>
+    <a href="https://ecomotel.com.au/" target="_blank" rel="noopener noreferrer" class="group block bg-white rounded-xl border border-stone-200 overflow-hidden hover:border-stone-300 transition-colors no-underline">
+      <div class="aspect-[16/10] overflow-hidden bg-stone-100">
+        <img src="/images/builds/ecomotel.webp" alt="Crossroads Ecomotel website" width="1200" height="750" class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-[1.02]" loading="lazy" decoding="async" />
+      </div>
+      <div class="px-4 py-3">
+        <p class="text-sm font-semibold text-stone-900">Crossroads Ecomotel</p>
+        <p class="text-xs text-stone-500 mt-0.5">ecomotel.com.au</p>
+      </div>
+    </a>
+  </div>
+  <div class="mt-5">
+    <a href="/motel-website-design/#audit-form" class="inline-flex items-center justify-center px-5 py-3 bg-[#4A554E] text-white text-sm font-semibold rounded-lg hover:bg-[#3d4640] transition-colors shadow-sm no-underline">Request a Free Website Audit</a>
+  </div>
+</div>
+
 Understanding Core Web Vitals for Motels
 ----------------------------------------
 
