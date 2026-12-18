@@ -17,9 +17,15 @@ const partners = [
   { name: "Motel Caloundra", src: "/images/legacy/motel-caloundra-logo.webp" },
   { name: "123 on Delany Guesthouse", src: "/images/legacy/123-on-delany-logo.png" },
 ];
+
+interface Props {
+  bordered?: boolean;
+}
+
+const { bordered = true } = Astro.props;
 ---
 
-<section class="py-16 md:py-20 bg-white border-t border-stone-200">
+<section class:list={["py-16 md:py-20 bg-white", bordered && "border-t border-stone-200"]}>
   <div class="max-w-7xl mx-auto px-6">
     
     <div class="text-center mb-10 md:mb-14">
