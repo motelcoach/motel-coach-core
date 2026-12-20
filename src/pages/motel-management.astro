@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PartnerGrid from '../components/PartnerGrid.astro';
+import OwnerQuote from '../components/OwnerQuote.astro';
 
 const services = [
   {
@@ -59,6 +60,8 @@ const services = [
   <div class="w-full bg-white">
     <PartnerGrid />
   </div>
+
+  <OwnerQuote length="long" />
 
   <div class="bg-[#F9F9F8]">
     <div class="max-w-3xl mx-auto px-6 divide-y divide-stone-200">

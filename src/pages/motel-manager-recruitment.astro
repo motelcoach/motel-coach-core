@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import OwnerQuote from '../components/OwnerQuote.astro';
 ---
 
 <BaseLayout
@@ -8,7 +9,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   hideFooterCta
 >
   <!-- Hero -->
-  <section class="bg-[#F9F9F8] border-b border-stone-200 py-24">
+  <section class="bg-[#F9F9F8] py-24">
     <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-12 gap-12 items-start">
       <div class="md:col-span-8">
         <p class="text-xs font-semibold uppercase tracking-widest text-[#4A554E] mb-4">Motel Manager Recruitment</p>
@@ -77,6 +78,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       </div>
     </div>
   </section>
+
+  <OwnerQuote />
 
   <!-- Problem / Why this matters -->
   <section class="bg-white py-24 border-b border-stone-200">
