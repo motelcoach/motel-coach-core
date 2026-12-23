@@ -11,6 +11,8 @@
     { "source": "/blog/motel-seo-checklist/", "destination": "/motel-seo/", "permanent": true },
     { "source": "/blog/motel-seo-checklist-2026", "destination": "/motel-seo/", "permanent": true },
     { "source": "/blog/motel-seo-checklist-2026/", "destination": "/motel-seo/", "permanent": true },
+    { "source": "/blog/hospitality-groups-to-watch-2026", "destination": "/blog/", "permanent": true },
+    { "source": "/blog/hospitality-groups-to-watch-2026/", "destination": "/blog/", "permanent": true },
     { "source": "/motel-revenue-management-course-waitlist", "destination": "/motel-revenue-management-course/", "permanent": true },
     { "source": "/motel-revenue-management-course-waitlist/", "destination": "/motel-revenue-management-course/", "permanent": true },
     { "source": "/motel-marketing-course-waitlist", "destination": "/motel-marketing-course/", "permanent": true },

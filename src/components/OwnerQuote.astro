@@ -5,32 +5,50 @@ interface Props {
 
 const { length = 'short' } = Astro.props;
 
-const short = 'Ben Douglas from Motel Coach has been exceptional for our motels in SEQ and NSW. He has helped with motel management, recruitment and training for our on-site teams, and we have seen performance improve in every area. Ben is a pleasure to work with and genuinely feels like part of our team. Highly recommended.';
+const randalShort = 'Ben Douglas from Motel Coach has been exceptional for our motels in SEQ and NSW. He has helped with motel management, recruitment and training for our on-site teams, and we have seen performance improve in every area. Ben is a pleasure to work with and genuinely feels like part of our team. Highly recommended.';
 
-const long = [
+const randalLong = [
   'Ben Douglas from Motel Coach has been an exceptional adviser to our motel operations in South East Queensland and New South Wales, and his contribution has made a significant difference to the way our properties operate. Ben has helped us across every part of the business, from day-to-day motel management to recruiting the right people and training our on-site teams so they are confident and capable. The result has been a clear improvement in performance across all areas of our operations.',
   'What sets Ben apart is the way he works. He is a pleasure to deal with, and he brings a level of care and commitment that makes you feel he is part of your own team rather than an outside consultant. For any motel owner looking to strengthen their management, build a great team and lift results, I would recommend Ben without hesitation.',
 ];
+
+const gabriele = 'Motel Coach has supported our motel operations over the past 8 years in marketing, operations and IT. He is very knowledgeable, easy to work with, and has improved our operations and profitability. We wouldn\'t hesitate to recommend his services.';
 ---
 
 <section class="border-y border-stone-200 bg-white">
   <div class="max-w-6xl mx-auto px-6 py-14 md:py-20">
-    <figure class="max-w-3xl border-l-2 border-[#4A554E] pl-6 md:pl-8">
-      <p class="text-xs font-semibold uppercase tracking-widest text-[#4A554E]">Owner</p>
-      <blockquote class:list={['mt-4 text-stone-800', length === 'short' ? 'text-xl md:text-2xl font-medium leading-snug tracking-tight' : 'space-y-4 text-lg leading-relaxed']}>
-        {length === 'short' ? (
-          <p>{short}</p>
-        ) : (
-          long.map((paragraph) => <p>{paragraph}</p>)
-        )}
-      </blockquote>
-      <figcaption class="mt-6 flex items-center gap-3">
-        <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#4A554E] text-xs font-semibold tracking-wide text-white" aria-hidden="true">RA</span>
-        <span>
-          <span class="block text-sm font-semibold text-stone-900">Randal Ashford</span>
-          <span class="block text-sm text-stone-500">Ashford Group Investments</span>
-        </span>
-      </figcaption>
-    </figure>
+    <div class="grid gap-12 lg:grid-cols-2 lg:gap-16">
+      <figure class="flex flex-col border-l-2 border-[#4A554E] pl-6 md:pl-8">
+        <p class="text-xs font-semibold uppercase tracking-widest text-[#4A554E]">Owner</p>
+        <blockquote class:list={['mt-4 text-stone-800', length === 'short' ? 'text-lg md:text-xl font-medium leading-snug tracking-tight' : 'space-y-4 text-base md:text-lg leading-relaxed']}>
+          {length === 'short' ? (
+            <p>{randalShort}</p>
+          ) : (
+            randalLong.map((paragraph) => <p>{paragraph}</p>)
+          )}
+        </blockquote>
+        <figcaption class="mt-auto flex items-center gap-3 pt-6">
+          <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#4A554E] text-xs font-semibold tracking-wide text-white" aria-hidden="true">RA</span>
+          <span>
+            <span class="block text-sm font-semibold text-stone-900">Randal Ashford</span>
+            <span class="block text-sm text-stone-500">Ashford Group Investments</span>
+          </span>
+        </figcaption>
+      </figure>
+
+      <figure class="flex flex-col border-l-2 border-[#4A554E] pl-6 md:pl-8">
+        <p class="text-xs font-semibold uppercase tracking-widest text-[#4A554E]">Owner</p>
+        <blockquote class:list={['mt-4 text-stone-800', length === 'short' ? 'text-lg md:text-xl font-medium leading-snug tracking-tight' : 'text-base md:text-lg leading-relaxed']}>
+          <p>{gabriele}</p>
+        </blockquote>
+        <figcaption class="mt-auto flex items-center gap-3 pt-6">
+          <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#4A554E] text-xs font-semibold tracking-wide text-white" aria-hidden="true">GD</span>
+          <span>
+            <span class="block text-sm font-semibold text-stone-900">Gabriele Demedio</span>
+            <span class="block text-sm text-stone-500">Casa Nostra Motel, Rockhampton &amp; Mackay</span>
+          </span>
+        </figcaption>
+      </figure>
+    </div>
   </div>
 </section>
